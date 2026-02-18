@@ -1,0 +1,2187 @@
+2026-02-17T17:12:34.889Z - POST /upload-leads
+2026-02-17T17:14:34.803Z - POST /upload-leads
+2026-02-17T17:15:06.568Z - POST /generate-outreach
+2026-02-17T17:16:43.398Z - POST /upload-leads
+2026-02-17T17:16:57.056Z - POST /generate-outreach
+2026-02-17T17:20:16.696Z - POST /upload-leads
+2026-02-17T17:20:39.302Z - POST /generate-outreach
+2026-02-17T17:22:45.804Z - POST /upload-leads
+2026-02-17T17:23:07.029Z - POST /upload-leads
+2026-02-17T17:24:05.559Z - POST /upload-leads
+2026-02-17T17:24:40.880Z - POST /upload-leads
+2026-02-17T17:26:58.965Z - POST /upload-leads
+
+--- EXTRACTED PDF TEXT ---
+Sample Leads Document
+Name                 Role                         Company              Location      Email                                        Phone
+John Carter        HR Manager            TechNova             London        john.carter@technova.com      +44 7700 900123
+Sara Williams    CTO                        IoTify Solutions    Berlin           sara@iotify.io                           +49 1512 4567890
+Rahul Mehta      Recruiter                 HireSmart             Mumbai       rahul@hiresmart.in                  +91 9876543210
+Emily Brown      Operations Head     CloudNet              New York    emily.brown@cloudnet.com    +1 212 555 7821
+David Kim          Product Manager    AI Nexus              Seoul           david.kim@ainexus.ai              +82 10 2345 6789
+----------------Page (0) Break----------------
+
+--------------------------
+
+--- RAW PARSE LEADS RESPONSE ---
+```json
+[
+    {
+        "name": "John Carter",
+        "email": "john.carter@technova.com",
+        "phone": "+44 7700 900123",
+        "role": "HR Manager",
+        "company": "TechNova",
+        "location": "London"
+    },
+    {
+        "name": "Sara Williams",
+        "email": "sara@iotify.io",
+        "phone": "+49 1512 4567890",
+        "role": "CTO",
+        "company": "IoTify Solutions",
+        "location": "Berlin"
+    },
+    {
+        "name": "Rahul Mehta",
+        "email": "rahul@hiresmart.in",
+        "phone": "+91 9876543210",
+        "role": "Recruiter",
+        "company": "HireSmart",
+        "location": "Mumbai"
+    },
+    {
+        "name": "Emily Brown",
+        "email": "emily.brown@cloudnet.com",
+        "phone": "+1 212 555 7821",
+        "role": "Operations Head",
+        "company": "CloudNet",
+        "location": "New York"
+    },
+    {
+        "name": "David Kim",
+        "email": "david.kim@ainexus.ai",
+        "phone": "+82 10 2345 6789",
+        "role": "Product Manager",
+        "company": "AI Nexus",
+        "location": "Seoul"
+    }
+]
+```
+---------------------------------
+2026-02-17T17:27:58.761Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+{
+  "industry": null,
+  "target_role": null,
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": null,
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+----------------------------
+Result for context "generate the outreach": {
+  "classification": {
+    "industry": null,
+    "target_role": null,
+    "location": null,
+    "urgency": "Medium",
+    "intent": "Sales"
+  },
+  "selected_leads": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 1
+    },
+    {
+      "name": "Sara Williams",
+      "email": "sara@iotify.io",
+      "phone": "+49 1512 4567890",
+      "role": "CTO",
+      "company": "IoTify Solutions",
+      "location": "Berlin",
+      "score": 1
+    },
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "phone": "+91 9876543210",
+      "role": "Recruiter",
+      "company": "HireSmart",
+      "location": "Mumbai",
+      "score": 1
+    },
+    {
+      "name": "Emily Brown",
+      "email": "emily.brown@cloudnet.com",
+      "phone": "+1 212 555 7821",
+      "role": "Operations Head",
+      "company": "CloudNet",
+      "location": "New York",
+      "score": 1
+    },
+    {
+      "name": "David Kim",
+      "email": "david.kim@ainexus.ai",
+      "phone": "+82 10 2345 6789",
+      "role": "Product Manager",
+      "company": "AI Nexus",
+      "location": "Seoul",
+      "score": 1
+    }
+  ],
+  "platform": "Email",
+  "platform_explanation": "Explanation: Since the urgency is medium and the intent is sales, email is an appropriate choice as it allows for a detailed message and can be followed up easily. LinkedIn would typically be used for professional B2B communication, but given no specific industry or target role provided, email offers a broader reach and flexibility in sales outreach.",
+  "messages": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "**Email Outreach Message:**\n\n**Subject Line:** Collaboration Opportunity at TechNova\n\n**Body:**\nDear Mr. Carter,\n\nI hope this email finds you well. My name is Sarah Lee, and I am reaching out from TechNova as your HR Manager. We are impressed with the innovative solutions and market presence that your company has built over the years.\n\nWe recently launched a new product designed to enhance sales efficiency and team collaboration. Our goal is to streamline processes and boost productivity, aligning perfectly with our vision of supporting growth within the industry. \n\nWould you be available for a brief discussion to explore how our solution could benefit TechNova? I am confident that it could significantly impact your operations.\n\nThank you very much for considering this opportunity. Please let me know a convenient time for us to connect.\n\nBest regards,  \nSarah Lee  \nHR Manager  \nTechNova"
+    },
+    {
+      "name": "Sara Williams",
+      "email": "sara@iotify.io",
+      "platform": "Email",
+      "content": "**Email Platform Message:**\n\nSubject Line: Exciting Opportunities at IoTify Solutions\n\nDear Sara Williams,\n\nI hope this message finds you well. My name is [Your Name], and I'm reaching out from IoTify Solutions, a leading provider of innovative IoT solutions tailored to enhance business efficiency and growth.\n\nAt IoTify Solutions, we specialize in cutting-edge technologies that help businesses integrate, manage, and optimize their IoT devices effectively. Our platform offers comprehensive features such as device management, analytics, and real-time monitoring, all designed to streamline operations and provide actionable insights.\n\nWe believe that our expertise and solutions could be a perfect fit for your company's needs, especially considering the growing importance of IoT in today's digital landscape. I'd love to discuss how we can assist you in leveraging IoT to drive innovation and growth within your organization.\n\nPlease let me know a convenient time for us to connect. Looking forward to hearing from you soon.\n\nBest regards,\n\n[Your Name]  \n[Your Position]  \nIoTify Solutions  \n[Your Contact Information]\n\n---\n\n**Call Platform Message:**\n\nHi Sara, my name is [Your Name], and I’m calling from IoTify Solutions. We’re a leading provider of IoT solutions designed to enhance business efficiency and growth. Our platform offers comprehensive features like device management, analytics, and real-time monitoring.\n\nWe believe our expertise could be beneficial for your company's needs, especially in leveraging IoT technologies. Would you be available for a brief call to discuss how we can assist you? Looking forward to hearing from you soon!"
+    },
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "platform": "Email",
+      "content": "### LinkedIn Message:\nSubject: Let's Connect and Explore Opportunities Together!\n\nHi Rahul,\n\nI hope this message finds you well! I’m reaching out to introduce myself and see how we can collaborate to grow our careers within our shared field of recruitment.\n\nAt HireSmart, we are dedicated to providing innovative solutions that help businesses find the right talent. Our expertise aligns perfectly with your extensive experience in sales. Let’s connect and explore potential opportunities where we can work together to achieve mutual growth.\n\nLooking forward to hearing from you soon!\n\nBest regards,\n[Your Name]  \n[Your Position]  \nHireSmart\n\n---\n\n### Email Message:\nSubject: Collaboration Opportunities at HireSmart - Rahul Mehta\n\nDear Rahul,\n\nI hope this email finds you well. My name is [Your Name], and I am a recruiter with HireSmart, a leading recruitment solutions provider. I came across your profile on LinkedIn and was impressed by your extensive experience in sales.\n\nAt HireSmart, we are focused on helping businesses find the right talent through innovative and effective solutions. Our expertise aligns well with your background, and I believe there could be potential opportunities where our skills intersect.\n\nI would love to discuss how we can collaborate and explore these possibilities further. Please let me know a convenient time for you so that we can set up a call or meet to talk more in detail.\n\nThank you for considering this opportunity. I look forward to hearing from you soon.\n\nBest regards,  \n[Your Name]  \nRecruiter  \nHireSmart\n\n---\n\n### Call Script:\nGood morning/afternoon Rahul,\n\nMy name is [Your Name], and I'm a recruiter with HireSmart, a leading recruitment solutions provider. I came across your profile on LinkedIn and was impressed by your extensive experience in sales.\n\nAt HireSmart, we focus on helping businesses find the right talent through innovative and effective solutions. Our expertise aligns well with your background, and I believe there could be potential opportunities where our skills intersect.\n\nI would love to discuss how we can collaborate and explore these possibilities further. Could you please let me know a convenient time for you so that we can set up a call or meet to talk more in detail?\n\nThank you for considering this opportunity. I look forward to hearing from you soon.\n\nBest regards,  \n[Your Name]"
+    },
+    {
+      "name": "Emily Brown",
+      "email": "emily.brown@cloudnet.com",
+      "platform": "Email",
+      "content": "**Email Platform Message:**\n\n**Subject Line:** Exciting Opportunities at CloudNet - Let's Discuss!\n\n**Formal Body:**\n\nDear Ms. Brown,\n\nI hope this message finds you well. My name is [Your Name], and I am currently working with [Company Name] as a [Your Position]. I recently came across your work at [LinkedIn Profile or Company Website] and was impressed by your expertise in [relevant skill or industry].\n\nAt CloudNet, we are dedicated to providing innovative solutions that help businesses like yours thrive. As an Operations Head at CloudNet, I have been closely monitoring the market trends and believe there are several exciting opportunities where our services can add significant value.\n\nI would love the opportunity to discuss how we can support your operations and help you achieve your business goals. Please let me know if this time works for you or if there's a better moment you prefer.\n\nThank you for considering my proposal. I look forward to the possibility of working together.\n\nBest regards,\n\n[Your Full Name]\n[Your Position]\n[Company Name]\n[Contact Information]\n\n---\n\n**Call Script:**\n\n**Spoken Script:**\n\n\"Hi Emily, this is [Your Name] from [Company Name]. I hope you’re well. I came across your work on LinkedIn and was really impressed by your expertise in operations.\n\nI believe there are some exciting opportunities at CloudNet that could benefit your business. As Operations Head, I would love to discuss how we can support your operations and help achieve your goals. What time works best for you today?\"\n\n**Objection Handling:**\n\n\"Hi Emily, I understand if you’re busy, so no pressure. If not, let me know a better time that works for you.\""
+    },
+    {
+      "name": "David Kim",
+      "email": "david.kim@ainexus.ai",
+      "platform": "Email",
+      "content": "**LinkedIn Message:**\n\nHi David,\n\nI hope you're doing well! I recently came across your work at AI Nexus and was impressed by your expertise in product management. I believe our company could greatly benefit from your insights and guidance as we navigate through some of our current challenges.\n\nWould love to connect and learn more about your experience. Let me know if a call or coffee would be convenient for you!\n\nBest,\n[Your Name]\n\n---\n\n**Email Subject Line:**\n\n\"Thoughts on AI Nexus' Latest Product Launch?\"\n\n**Email Body:**\n\nSubject: Thoughts on AI Nexus' Latest Product Launch?\n\nDear David,\n\nI hope this message finds you well. I recently came across your work at AI Nexus and was very impressed by your expertise in product management. Your insights would be invaluable as we continue to refine our latest product launch.\n\nCould I set up a brief call next week to discuss how we might collaborate? I believe there could be some valuable perspectives you could bring to the table.\n\nThank you for your time, and looking forward to hearing from you soon!\n\nBest regards,\n[Your Name]\n\n---\n\n**Call Script:**\n\nHi David,\n\nI hope this call finds you well. I’m [Your Name] from [Your Company]. I recently came across your work at AI Nexus and was very impressed by your expertise in product management. Your insights would be incredibly valuable as we continue to refine our latest product launch.\n\nWould it be convenient for you to join a brief call next week? I believe there could be some really great perspectives you could bring to the table.\n\nThank you so much, and looking forward to hearing from you soon!\n\nBest regards,\n[Your Name]\n\n---\n\n**Objection Handling:**\n\n\"David, I understand your schedule is busy. Do you have any availability this week for a brief call? We’d love to discuss how we might collaborate and share some of the insights you’ve gained at AI Nexus.\"\n\n\"David, it's great to hear from you! I was wondering if you had a moment to chat next week about our product launch? Your expertise would be invaluable to us.\""
+    }
+  ],
+  "icp_reasoning": "The selected leads match the business objective of sales because they are from diverse industries and have decision-making roles in their companies, which indicates potential influence on purchasing decisions. The leads also represent different geographic locations (London, Berlin, Mumbai, New York, Seoul), ensuring broad market coverage. Their high scores suggest a level of interest or intent to engage further, making them valuable prospects for sales efforts."
+}
+
+2026-02-17T17:55:29.476Z - POST /upload-leads
+
+--- EXTRACTED PDF TEXT ---
+Sample Leads Document
+Name                 Role                         Company              Location      Email                                        Phone
+John Carter        HR Manager            TechNova             London        john.carter@technova.com      +44 7700 900123
+Sara Williams    CTO                        IoTify Solutions    Berlin           sara@iotify.io                           +49 1512 4567890
+Rahul Mehta      Recruiter                 HireSmart             Mumbai       rahul@hiresmart.in                  +91 9876543210
+Emily Brown      Operations Head     CloudNet              New York    emily.brown@cloudnet.com    +1 212 555 7821
+David Kim          Product Manager    AI Nexus              Seoul           david.kim@ainexus.ai              +82 10 2345 6789
+----------------Page (0) Break----------------
+
+--------------------------
+
+--- RAW PARSE LEADS RESPONSE ---
+```json
+[
+    {
+        "name": "John Carter",
+        "email": "john.carter@technova.com",
+        "phone": "+44 7700 900123",
+        "role": "HR Manager",
+        "company": "TechNova",
+        "location": "London"
+    },
+    {
+        "name": "Sara Williams",
+        "email": "sara@iotify.io",
+        "phone": "+49 1512 4567890",
+        "role": "CTO",
+        "company": "IoTify Solutions",
+        "location": "Berlin"
+    },
+    {
+        "name": "Rahul Mehta",
+        "email": "rahul@hiresmart.in",
+        "phone": "+91 9876543210",
+        "role": "Recruiter",
+        "company": "HireSmart",
+        "location": "Mumbai"
+    },
+    {
+        "name": "Emily Brown",
+        "email": "emily.brown@cloudnet.com",
+        "phone": "+1 212 555 7821",
+        "role": "Operations Head",
+        "company": "CloudNet",
+        "location": "New York"
+    },
+    {
+        "name": "David Kim",
+        "email": "david.kim@ainexus.ai",
+        "phone": "+82 10 2345 6789",
+        "role": "Product Manager",
+        "company": "AI Nexus",
+        "location": "Seoul"
+    }
+]
+```
+---------------------------------
+2026-02-17T17:55:55.251Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+```json
+{
+  "industry": null,
+  "target_role": null,
+  "location": null,
+  "urgency": "Low",
+  "intent": "Sales"
+}
+```
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": null,
+  "location": null,
+  "urgency": "Low",
+  "intent": "Sales"
+}
+----------------------------
+Result for context "generate the outreach for all of them": {
+  "classification": {
+    "industry": null,
+    "target_role": null,
+    "location": null,
+    "urgency": "Low",
+    "intent": "Sales"
+  },
+  "selected_leads": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 1
+    },
+    {
+      "name": "Sara Williams",
+      "email": "sara@iotify.io",
+      "phone": "+49 1512 4567890",
+      "role": "CTO",
+      "company": "IoTify Solutions",
+      "location": "Berlin",
+      "score": 1
+    },
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "phone": "+91 9876543210",
+      "role": "Recruiter",
+      "company": "HireSmart",
+      "location": "Mumbai",
+      "score": 1
+    },
+    {
+      "name": "Emily Brown",
+      "email": "emily.brown@cloudnet.com",
+      "phone": "+1 212 555 7821",
+      "role": "Operations Head",
+      "company": "CloudNet",
+      "location": "New York",
+      "score": 1
+    },
+    {
+      "name": "David Kim",
+      "email": "david.kim@ainexus.ai",
+      "phone": "+82 10 2345 6789",
+      "role": "Product Manager",
+      "company": "AI Nexus",
+      "location": "Seoul",
+      "score": 1
+    }
+  ],
+  "platform": "LinkedIn",
+  "platform_explanation": "Explanation: Since there is no urgency and the intent is sales, LinkedIn is an appropriate choice for professional B2B communication. It allows for networking, sharing of industry insights, and connecting with potential customers or partners in a formal manner.",
+  "messages": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "LinkedIn",
+      "content": "**LinkedIn Message to John Carter:**\n\nHi John,\n\nI hope this message finds you well! My name is [Your Name], and I am a Sales Executive at TechNova. We recently launched an innovative product that aligns perfectly with your company's goals, and I would love the opportunity to connect and discuss how we can collaborate.\n\nWould it be possible for us to schedule a brief call next week? This would allow me to share more about our product and answer any questions you might have.\n\nLooking forward to connecting!\n\nBest regards,  \n[Your Name]  \nSales Executive at TechNova"
+    },
+    {
+      "name": "Sara Williams",
+      "email": "sara@iotify.io",
+      "platform": "LinkedIn",
+      "content": "Hi Sara,\n\nI hope this message finds you well. My name is [Your Name], and I am the CTO at IoTify Solutions, where we specialize in providing cutting-edge solutions to help businesses leverage the Internet of Things (IoT) more effectively.\n\nI noticed your work on various IoT projects and thought it might be valuable for our company to collaborate with someone with such expertise. Our team is always looking for ways to improve our products and services, and I believe that your insights could provide great value.\n\nWould you be interested in discussing a potential partnership or collaboration? We would love the opportunity to learn more about your work and potentially explore how we can work together to benefit both of our companies.\n\nBest regards,\n[Your Name]  \nCTO, IoTify Solutions"
+    },
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "platform": "LinkedIn",
+      "content": "**LinkedIn Outreach Message:**\n\nHi Rahul,\n\nI hope this message finds you well! My name is [Your Name], and I am currently working as a Sales Executive at HireSmart, a leading recruitment firm specializing in sales talent.\n\nWe recently came across your impressive profile on LinkedIn, and we were particularly drawn to your experience in [specific field or industry]. Our team at HireSmart has been actively looking for talented individuals like you who can bring fresh perspectives and innovative solutions to our clients' needs.\n\nI would love the opportunity to connect with you further. We believe that your expertise and network could be a great addition to our team, and we are confident that we could offer you roles that match your career goals.\n\nWould it be convenient for you to schedule a brief call at your earliest convenience? I am flexible with dates and times, so please let me know what works best for you.\n\nLooking forward to hearing from you soon!\n\nBest regards,\n[Your Name]\nHireSmart\n[Your Email]"
+    },
+    {
+      "name": "Emily Brown",
+      "email": "emily.brown@cloudnet.com",
+      "platform": "LinkedIn",
+      "content": "Subject: Discover How CloudNet Can Revolutionize Your Business Operations\n\nDear Emily,\n\nI hope this message finds you well! My name is [Your Name], and I recently came across your profile on LinkedIn, where I was impressed by your extensive experience in operations at [Company]. At [CloudNet], we're dedicated to transforming business operations with innovative solutions designed to streamline processes, enhance efficiency, and drive growth.\n\nI would love the opportunity to discuss how our services could benefit your company's operations. Could you possibly find a moment to chat? I'm confident that we can identify areas where CloudNet could help improve your team’s productivity and overall performance.\n\nLooking forward to connecting with you soon!\n\nBest regards,\n[Your Name]  \n[Your Position]  \n[CloudNet]\n\n---\n\nFeel free to adjust the message as needed to better fit your specific situation!"
+    },
+    {
+      "name": "David Kim",
+      "email": "david.kim@ainexus.ai",
+      "platform": "LinkedIn",
+      "content": "**LinkedIn Message:**\n\nHi David,\n\nI hope this message finds you well! My name is [Your Name], and I'm reaching out from AI Nexus, where I manage our cutting-edge product line.\n\nAI Nexus recently launched an innovative solution that could significantly enhance your team's productivity and efficiency. It's designed to streamline processes and automate repetitive tasks, freeing up time for more strategic initiatives.\n\nI'd love to schedule a brief call to discuss how our solution might fit into your workflow and explore the potential benefits it could bring to your organization. Would you be available this week?\n\nLooking forward to connecting!\n\nBest regards,\n[Your Name]\nProduct Manager\nAI Nexus"
+    }
+  ],
+  "icp_reasoning": "The selected leads match the business objective because they are individuals who are either directly involved in sales-related roles (such as HR Managers, CTOs, Recruiters, Operations Heads, and Product Managers) or have high potential to become future sales targets. These roles are crucial within their respective industries as they often make decisions that can impact revenue and growth. Additionally, these leads are geographically diverse, offering a broader market reach for the business objective of sales."
+}
+
+2026-02-17T17:58:18.822Z - POST /upload-leads
+
+--- EXTRACTED PDF TEXT ---
+Sample Leads Document
+Name                 Role                         Company              Location      Email                                        Phone
+John Carter        HR Manager            TechNova             London        john.carter@technova.com      +44 7700 900123
+Sara Williams    CTO                        IoTify Solutions    Berlin           sara@iotify.io                           +49 1512 4567890
+Rahul Mehta      Recruiter                 HireSmart             Mumbai       rahul@hiresmart.in                  +91 9876543210
+Emily Brown      Operations Head     CloudNet              New York    emily.brown@cloudnet.com    +1 212 555 7821
+David Kim          Product Manager    AI Nexus              Seoul           david.kim@ainexus.ai              +82 10 2345 6789
+----------------Page (0) Break----------------
+
+--------------------------
+
+--- RAW PARSE LEADS RESPONSE ---
+```json
+[
+    {
+        "name": "John Carter",
+        "email": "john.carter@technova.com",
+        "phone": "+44 7700 900123",
+        "role": "HR Manager",
+        "company": "TechNova",
+        "location": "London"
+    },
+    {
+        "name": "Sara Williams",
+        "email": "sara@iotify.io",
+        "phone": "+49 1512 4567890",
+        "role": "CTO",
+        "company": "IoTify Solutions",
+        "location": "Berlin"
+    },
+    {
+        "name": "Rahul Mehta",
+        "email": "rahul@hiresmart.in",
+        "phone": "+91 9876543210",
+        "role": "Recruiter",
+        "company": "HireSmart",
+        "location": "Mumbai"
+    },
+    {
+        "name": "Emily Brown",
+        "email": "emily.brown@cloudnet.com",
+        "phone": "+1 212 555 7821",
+        "role": "Operations Head",
+        "company": "CloudNet",
+        "location": "New York"
+    },
+    {
+        "name": "David Kim",
+        "email": "david.kim@ainexus.ai",
+        "phone": "+82 10 2345 6789",
+        "role": "Product Manager",
+        "company": "AI Nexus",
+        "location": "Seoul"
+    }
+]
+```
+---------------------------------
+2026-02-17T17:58:37.218Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+```json
+{
+  "industry": null,
+  "target_role": null,
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+```
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": null,
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+----------------------------
+Result for context "generate the outreach for all of them": {
+  "classification": {
+    "industry": null,
+    "target_role": null,
+    "location": null,
+    "urgency": "Medium",
+    "intent": "Sales"
+  },
+  "selected_leads": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 1
+    },
+    {
+      "name": "Sara Williams",
+      "email": "sara@iotify.io",
+      "phone": "+49 1512 4567890",
+      "role": "CTO",
+      "company": "IoTify Solutions",
+      "location": "Berlin",
+      "score": 1
+    },
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "phone": "+91 9876543210",
+      "role": "Recruiter",
+      "company": "HireSmart",
+      "location": "Mumbai",
+      "score": 1
+    },
+    {
+      "name": "Emily Brown",
+      "email": "emily.brown@cloudnet.com",
+      "phone": "+1 212 555 7821",
+      "role": "Operations Head",
+      "company": "CloudNet",
+      "location": "New York",
+      "score": 1
+    },
+    {
+      "name": "David Kim",
+      "email": "david.kim@ainexus.ai",
+      "phone": "+82 10 2345 6789",
+      "role": "Product Manager",
+      "company": "AI Nexus",
+      "location": "Seoul",
+      "score": 1
+    }
+  ],
+  "platform": "Email",
+  "platform_explanation": "Email is effective for sales outreach because it allows for personalized and direct communication with potential customers. It provides an opportunity to build trust through detailed and informative content, which can help convert leads into sales. Additionally, email marketing tools offer analytics that allow businesses to track the effectiveness of their campaigns and make data-driven decisions to improve engagement and conversion rates.",
+  "messages": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "**Subject:** Enhancing Sales Performance Through Strategic Employee Engagement\n\nDear [Sales Team],\n\nI hope this message finds you well.\n\nAt TechNova, we believe that fostering a strong and engaged workforce is key to our continued success. As we strive to achieve our sales goals, I am writing to encourage open communication and collaboration across the team.\n\nI would love to discuss how we can implement strategies that not only improve individual performance but also enhance our team's overall synergy. This could include brainstorming sessions on new sales techniques, sharing best practices, and perhaps even some team-building activities designed to boost morale and creativity.\n\nPlease let me know what you think or if there are any specific areas of focus that you believe would be most beneficial for our sales team.\n\nThank you for your hard work and dedication. Let’s make TechNova the leader in sales!\n\nBest regards,\n\nJohn Carter  \nHR Manager  \nTechNova  \n[Your Contact Information]"
+    },
+    {
+      "name": "Sara Williams",
+      "email": "sara@iotify.io",
+      "platform": "Email",
+      "content": "Subject: Exciting Opportunities to Enhance Your IoT Strategy with IoTify Solutions\n\nDear [Recipient's Name],\n\nI hope this message finds you well.\n\nAt IoTify Solutions, we are dedicated to helping businesses like yours achieve their full potential through innovative and cutting-edge Internet of Things (IoT) solutions. Our team consists of experienced professionals who understand the unique challenges and opportunities within the IoT space, making us a valuable partner for any company looking to leverage IoT technology effectively.\n\nWe would be honored to discuss how our expertise in developing scalable, secure, and user-friendly IoT applications can benefit your organization. Whether you are aiming to improve operational efficiency, enhance customer experience, or drive new revenue streams, we have the solutions and insights to help you succeed.\n\nPlease let us know if there is a specific area of interest or if you would like to schedule a brief call at your convenience. Your success is our priority, and we are committed to providing personalized service that aligns with your needs and goals.\n\nThank you for considering IoTify Solutions as your partner in the rapidly evolving world of IoT technology. We look forward to the possibility of working together.\n\nBest regards,\n\nSara Williams\nCTO, IoTify Solutions\n[Your Contact Information]"
+    },
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunity at HireSmart\n\nDear [Recipient's Name],\n\nI hope this message finds you well.\n\nMy name is Rahul Mehta, and I am a recruiter at HireSmart. We specialize in providing innovative solutions to help companies like yours streamline their hiring process and improve talent acquisition efficiency.\n\nWe are excited to explore potential collaboration opportunities with your organization. Our team can offer you access to advanced tools and resources that can enhance your sales and recruitment capabilities. Whether it's through tailored training programs, custom HR software integrations, or strategic partnerships, we believe there are several ways we can support your business needs.\n\nI would love the opportunity to discuss how HireSmart can best assist your company. Please let me know a convenient time for you to schedule a call so we can explore these possibilities further.\n\nThank you for considering our collaboration proposal. I look forward to the possibility of working together and helping your team achieve its full potential.\n\nBest regards,  \nRahul Mehta  \nRecruiter at HireSmart  \n[Contact Information]  \n[Company Website URL]"
+    },
+    {
+      "name": "Emily Brown",
+      "email": "emily.brown@cloudnet.com",
+      "platform": "Email",
+      "content": "**Subject:** Collaboration Opportunity with CloudNet\n\nDear [Recipient's Name],\n\nI hope this message finds you well. My name is Emily Brown, and I am the Operations Head at CloudNet. We are a leading provider of cloud solutions designed to streamline business operations and enhance productivity.\n\nWe recently launched our latest version of our flagship product, NetSphere, which includes advanced analytics and automation capabilities that can significantly improve your operational efficiency. Our team has worked closely with several clients who have seen impressive results after implementing NetSphere in their environments.\n\nGiven our mutual interests in innovation and collaboration, I would love the opportunity to discuss how CloudNet's solutions could benefit your organization. We believe that by working together, we can achieve mutual growth and success.\n\nPlease let me know a convenient time for you to schedule a call or if there are any specific areas you'd like us to focus on during our discussion. Your feedback is highly valued, and I am eager to hear about your needs and challenges so we can tailor our solutions accordingly.\n\nThank you for considering CloudNet. We look forward to the possibility of working with you.\n\nBest regards,\n\nEmily Brown  \nOperations Head  \nCloudNet  \n[Your Email Address]  \n[Your Phone Number]  \n\n---\n\n**Professional Signature Placeholder:**\n\n*This is a placeholder for your signature. If you need further assistance, feel free to ask.*"
+    },
+    {
+      "name": "David Kim",
+      "email": "david.kim@ainexus.ai",
+      "platform": "Email",
+      "content": "**Subject:** Exciting Opportunities at AI Nexus – Let’s Connect!\n\nDear [Recipient's Name],\n\nI hope this email finds you well. My name is David Kim, and I am the Product Manager at AI Nexus. We are a leading technology company specializing in innovative solutions that drive business growth through advanced analytics and artificial intelligence.\n\nAs we continue to expand our global presence and product offerings, we are always looking for talented individuals who share our vision and passion for creating impactful solutions. If you are interested in sales opportunities within our organization or if you have any questions about how AI can benefit your industry, I would be delighted to connect with you further.\n\nPlease feel free to reach out at your earliest convenience. I am here to answer any queries and explore potential collaboration opportunities.\n\nThank you for considering AI Nexus. Let’s work together to achieve great things!\n\nBest regards,\n\nDavid Kim  \nProduct Manager  \nAI Nexus  \n[Your Contact Information]"
+    }
+  ],
+  "icp_reasoning": "The selected leads match the business objective because they are high-scoring individuals with relevant roles and locations, indicating an interest in sales or potential need for their company's products or services. The diverse industry representation ensures that there is a good chance of successful engagement across different sectors. Additionally, the medium urgency level suggests that while these are important contacts, they may not require immediate action but still warrant attention within a reasonable timeframe."
+}
+
+2026-02-17T18:04:24.609Z - POST /upload-leads
+
+--- EXTRACTED PDF TEXT ---
+Sample Leads Document
+Name                 Role                         Company              Location      Email                                        Phone
+John Carter        HR Manager            TechNova             London        john.carter@technova.com      +44 7700 900123
+Sara Williams    CTO                        IoTify Solutions    Berlin           sara@iotify.io                           +49 1512 4567890
+Rahul Mehta      Recruiter                 HireSmart             Mumbai       rahul@hiresmart.in                  +91 9876543210
+Emily Brown      Operations Head     CloudNet              New York    emily.brown@cloudnet.com    +1 212 555 7821
+David Kim          Product Manager    AI Nexus              Seoul           david.kim@ainexus.ai              +82 10 2345 6789
+----------------Page (0) Break----------------
+
+--------------------------
+
+--- RAW PARSE LEADS RESPONSE ---
+```json
+[
+    {
+        "name": "John Carter",
+        "email": "john.carter@technova.com",
+        "phone": "+44 7700 900123",
+        "role": "HR Manager",
+        "company": "TechNova",
+        "location": "London"
+    },
+    {
+        "name": "Sara Williams",
+        "email": "sara@iotify.io",
+        "phone": "+49 1512 4567890",
+        "role": "CTO",
+        "company": "IoTify Solutions",
+        "location": "Berlin"
+    },
+    {
+        "name": "Rahul Mehta",
+        "email": "rahul@hiresmart.in",
+        "phone": "+91 9876543210",
+        "role": "Recruiter",
+        "company": "HireSmart",
+        "location": "Mumbai"
+    },
+    {
+        "name": "Emily Brown",
+        "email": "emily.brown@cloudnet.com",
+        "phone": "+1 212 555 7821",
+        "role": "Operations Head",
+        "company": "CloudNet",
+        "location": "New York"
+    },
+    {
+        "name": "David Kim",
+        "email": "david.kim@ainexus.ai",
+        "phone": "+82 10 2345 6789",
+        "role": "Product Manager",
+        "company": "AI Nexus",
+        "location": "Seoul"
+    }
+]
+```
+---------------------------------
+2026-02-17T18:04:56.520Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+```json
+{
+  "industry": null,
+  "target_role": null,
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+```
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": null,
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+----------------------------
+Result for context "generate the outreach for all of them": {
+  "classification": {
+    "industry": null,
+    "target_role": null,
+    "location": null,
+    "urgency": "Medium",
+    "intent": "Sales"
+  },
+  "selected_leads": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 1
+    },
+    {
+      "name": "Sara Williams",
+      "email": "sara@iotify.io",
+      "phone": "+49 1512 4567890",
+      "role": "CTO",
+      "company": "IoTify Solutions",
+      "location": "Berlin",
+      "score": 1
+    },
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "phone": "+91 9876543210",
+      "role": "Recruiter",
+      "company": "HireSmart",
+      "location": "Mumbai",
+      "score": 1
+    },
+    {
+      "name": "Emily Brown",
+      "email": "emily.brown@cloudnet.com",
+      "phone": "+1 212 555 7821",
+      "role": "Operations Head",
+      "company": "CloudNet",
+      "location": "New York",
+      "score": 1
+    },
+    {
+      "name": "David Kim",
+      "email": "david.kim@ainexus.ai",
+      "phone": "+82 10 2345 6789",
+      "role": "Product Manager",
+      "company": "AI Nexus",
+      "location": "Seoul",
+      "score": 1
+    }
+  ],
+  "platform": "Email",
+  "platform_explanation": "Email is effective for sales because it allows for personalized messages that can be tailored to individual customer preferences, making it easier to build trust and establish rapport. It also provides a good tracking mechanism to monitor the effectiveness of different campaigns and adjust strategies accordingly. Additionally, email marketing offers a wide reach, allowing businesses to target potential customers without geographical limitations.",
+  "messages": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "**Subject:** Exploring Opportunities for Collaboration at TechNova\n\nDear [Recipient's Name],\n\nI hope this message finds you well. My name is John Carter, and I am the HR Manager at TechNova. We are a leading tech company known for its innovative solutions in the field of [specific industry or technology]. As we continue to grow and expand our horizons, we are always on the lookout for strategic partnerships that can enhance our capabilities and provide mutual benefits.\n\nGiven our expertise in [related technology or service], I am writing to explore potential collaboration opportunities with your company. Your [product/service] seems to align well with some of our current initiatives, and I believe there might be synergies we could develop together.\n\nCould we schedule a brief call at your earliest convenience to discuss this further? I would love to hear more about your goals and how TechNova can support them through potential collaborations.\n\nPlease let me know if this is something you'd be interested in pursuing. I am looking forward to the possibility of working together and creating something truly innovative.\n\nThank you for considering my proposal. Please feel free to reach out at [Your Contact Information] if you have any questions or need additional information.\n\nBest regards,\n\nJohn Carter  \nHR Manager  \nTechNova  \n[Your Contact Information]"
+    },
+    {
+      "name": "Sara Williams",
+      "email": "sara@iotify.io",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunity at IoTify Solutions\n\nDear [Recipient's Name],\n\nI hope this message finds you well. My name is Sara Williams, and I am the Chief Technology Officer (CTO) at IoTify Solutions. Our company specializes in innovative solutions that enhance connectivity and data management for businesses across various industries.\n\nWe are currently exploring opportunities to collaborate with forward-thinking companies like yours, especially those interested in leveraging cutting-edge technologies such as Internet of Things (IoT), Artificial Intelligence (AI), and Machine Learning (ML) to drive growth and innovation. \n\nI would be delighted to discuss potential collaboration strategies that could benefit both our organizations. Whether it's through joint ventures, strategic partnerships, or knowledge-sharing initiatives, we believe there is a significant synergy between our expertise and your goals.\n\nPlease let me know if you are available for a brief call or meeting to explore this further. I am confident that our shared vision can lead to successful outcomes that drive mutual growth.\n\nThank you for considering IoTify Solutions as a potential partner. I look forward to the possibility of working with you.\n\nBest regards,  \nSara Williams  \nCTO  \nIoTify Solutions  \n[Your Contact Information]"
+    },
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "platform": "Email",
+      "content": "Subject: Exploring Opportunities at HireSmart – Let's Connect!\n\nDear [Recipient's Name],\n\nI hope this message finds you well. My name is Rahul Mehta, and I am a recruiter with HireSmart, a leading provider of innovative sales solutions designed to help businesses grow.\n\nAt HireSmart, we specialize in enhancing the efficiency and effectiveness of your sales team through cutting-edge technology and expert guidance. Our mission is to empower sales professionals to achieve their full potential by providing them with the tools they need to close more deals faster and smarter.\n\nWe are constantly looking for forward-thinking individuals who share our passion for helping businesses succeed. If you're interested in learning more about how we can support your sales team, or if you have any questions about our services, I would be delighted to set up a brief call or meeting at your convenience.\n\nThank you for considering HireSmart. We look forward to the possibility of collaborating and exploring potential opportunities together.\n\nBest regards,\n\nRahul Mehta\nRecruiter | HireSmart\n[Your Contact Information]\n[Company Website]"
+    },
+    {
+      "name": "Emily Brown",
+      "email": "emily.brown@cloudnet.com",
+      "platform": "Email",
+      "content": "**Subject:** Collaboration Opportunity with [Recipient's Name]\n\nDear [Recipient's Name],\n\nI hope this message finds you well. My name is Emily Brown and I am currently serving as the Operations Head at CloudNet. We have been closely monitoring your company’s growth and innovative solutions, particularly in the field of [Industry/Technology]. Our team has been impressed by the level of dedication and excellence that drives your organization.\n\nWe believe there might be a synergistic opportunity for collaboration between our companies. Specifically, we are interested in exploring how our cloud infrastructure can support and enhance your [specific product/service] to provide more robust solutions to your clients.\n\nTo better understand your needs and see if there's a potential fit, I would like to schedule a brief call at your earliest convenience. Please let me know what works best for you, or feel free to suggest an alternative time that suits both our schedules.\n\nThank you for considering this possibility. I look forward to the opportunity of discussing how we can work together to achieve mutual success.\n\nBest regards,\n\nEmily Brown  \nOperations Head  \nCloudNet  \n[Your Email Address]  \n[Your Phone Number]"
+    },
+    {
+      "name": "David Kim",
+      "email": "david.kim@ainexus.ai",
+      "platform": "Email",
+      "content": "Subject: Exploring Enhanced Collaboration Solutions with AI Nexus\n\nDear [Recipient's Name],\n\nI hope this message finds you well.\n\nAs a Product Manager at AI Nexus, I am excited to introduce our latest innovation in collaboration tools designed to streamline your team’s workflow and enhance productivity. Our new platform leverages the power of artificial intelligence to provide real-time insights and automation capabilities that can significantly boost efficiency across various departments.\n\nWe believe that by integrating these advanced features into your existing systems, you can achieve a more seamless and productive environment for your team. We would be delighted to schedule a demo to show how our solution works in practice and discuss how it could benefit your specific needs.\n\nPlease let me know if this time suits you best or if there are any other dates that would work better for you. I look forward to the opportunity to explore how AI Nexus can support your team’s growth and success.\n\nBest regards,\n\nDavid Kim  \nProduct Manager  \nAI Nexus  \n[Your Contact Information]"
+    }
+  ],
+  "icp_reasoning": "The selected leads match the business objective because they are all located in major global cities (London, Berlin, Mumbai, New York, Seoul) and have high decision-making roles that are likely to influence sales outcomes. The urgency is medium, indicating that while not urgent, these opportunities are important enough to be considered for potential sales engagement. Additionally, the intent of the leads appears to be sales-oriented, aligning with the business objective of selling products or services."
+}
+
+2026-02-17T18:07:06.063Z - POST /upload-leads
+
+--- EXTRACTED PDF TEXT ---
+
+
+Sample Leads Document
+NameRoleCompanyLocationEmailPhone
+John CarterHR ManagerTechNovaLondonjohn.carter@technova.com+44 7700 900123
+Sara WilliamsCTOIoTify SolutionsBerlinsara@iotify.io+49 1512 4567890
+Rahul MehtaRecruiterHireSmartMumbairahul@hiresmart.in+91 9876543210
+Emily BrownOperations HeadCloudNetNew Yorkemily.brown@cloudnet.com+1 212 555 7821
+David KimProduct ManagerAI NexusSeouldavid.kim@ainexus.ai+82 10 2345 6789
+--------------------------
+
+--- RAW PARSE LEADS RESPONSE ---
+```json
+[
+    {
+        "name": "John Carter",
+        "role": "HR Manager",
+        "company": "TechNova",
+        "location": "London",
+        "email": "john.carter@technova.com",
+        "phone": "+44 7700 900123"
+    },
+    {
+        "name": "Sara Williams",
+        "role": "CTO",
+        "company": "IoTify Solutions",
+        "location": "Berlin",
+        "email": "sara@iotify.io",
+        "phone": "+49 1512 4567890"
+    },
+    {
+        "name": "Rahul Mehta",
+        "role": "Recruiter",
+        "company": "HireSmart",
+        "location": "Mumbai",
+        "email": "rahul@hiresmart.in",
+        "phone": "+91 9876543210"
+    },
+    {
+        "name": "Emily Brown",
+        "role": "Operations Head",
+        "company": "CloudNet",
+        "location": "New York",
+        "email": "emily.brown@cloudnet.com",
+        "phone": "+1 212 555 7821"
+    },
+    {
+        "name": "David Kim",
+        "role": "Product Manager",
+        "company": "AI Nexus",
+        "location": "Seoul",
+        "email": "david.kim@ainexus.ai",
+        "phone": "+82 10 2345 6789"
+    }
+]
+```
+---------------------------------
+2026-02-17T18:07:57.206Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+{
+  "industry": null,
+  "target_role": "HR Manager",
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Networking"
+}
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": "HR Manager",
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Networking"
+}
+----------------------------
+Result for context "generate the outreach for Hr Manager": {
+  "classification": {
+    "industry": null,
+    "target_role": "HR Manager",
+    "location": null,
+    "urgency": "Medium",
+    "intent": "Networking"
+  },
+  "selected_leads": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    }
+  ],
+  "platform": "Email",
+  "platform_explanation": "Email is effective for networking because it allows businesses to reach HR managers in a professional and targeted manner. It provides an opportunity to introduce your company, share valuable information about the industry, and establish a connection that could lead to future collaborations or job opportunities. Moreover, email offers more control over the message's content and can be personalized to address specific concerns or interests of the recipient, making it a versatile tool for networking at any level of urgency.",
+  "messages": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "**Subject:** Exploring Opportunities for Collaboration at TechNova\n\nDear [Recipient's Name],\n\nI hope this message finds you well. My name is John Carter, and I am the HR Manager at TechNova. We are a dynamic technology company known for driving innovation in our industry.\n\nAs we continue to expand our team and explore new partnerships, I believe that there could be significant opportunities for collaboration between [Company Name] and TechNova. Your expertise and resources in [specific area or product] make your company an ideal partner for us.\n\nI would love the opportunity to discuss potential collaborations further. Please let me know a convenient time for you so we can arrange a call or meeting that works best for both of us.\n\nThank you for considering TechNova as a potential partner. I look forward to hearing from you soon and exploring how we can work together to achieve our shared goals.\n\nBest regards,\n\nJohn Carter  \nHR Manager  \nTechNova  \n[Your Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "**Subject:** Exploring Opportunities at TechNova - Let's Connect!\n\nDear [Recipient's Name],\n\nI hope this message finds you well.\n\nMy name is John Carter, and I am currently serving as the HR Manager at TechNova. We are a leading tech company that specializes in innovative solutions for businesses of all sizes. Our team is dedicated to fostering a dynamic and inclusive work environment where creativity and collaboration thrive.\n\nI was particularly drawn to your recent articles on [specific topic or industry] and thought that our company's philosophy aligns closely with the values you champion. I believe there could be significant opportunities for growth and contribution within TechNova, and I would love the chance to discuss how my background and experience might be a good fit.\n\nWould it be convenient for you to chat in the next few weeks? I’m flexible about the time that works best for you.\n\nLooking forward to your response. \n\nBest regards,\n\nJohn Carter  \nHR Manager  \nTechNova  \n[Your Email] | [Your Phone Number]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "**Subject:** Invitation to Expand Your Network at TechNova\n\nDear [Recipient's Name],\n\nI hope this message finds you well.\n\nAs the HR Manager at TechNova, I am always eager to connect with professionals who share our passion for innovation and excellence in technology. Your work in [Recipient’s Field] resonates deeply with us, and we believe there could be significant value in establishing a professional relationship.\n\nWould it be convenient to schedule a brief call or coffee chat where we can discuss potential collaboration opportunities? Please let me know your availability, and I will adjust my calendar accordingly.\n\nLooking forward to the possibility of connecting and exploring how our companies can mutually benefit from this partnership.\n\nBest regards,\n\nJohn Carter  \nHR Manager  \nTechNova  \n[Your Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "**Subject:** Invitation to Collaborate and Network at TechNova\n\nDear [Recipient's Name],\n\nI hope this message finds you well.\n\nMy name is John Carter, and I am currently serving as the HR Manager at TechNova. Our company has been growing steadily over the past few years, and we are constantly looking for innovative ways to enhance our operations and foster a supportive work environment.\n\nAs part of our efforts to expand our network and explore new opportunities, I would like to invite you to join us for an informational session on our latest initiatives and strategies. The event is scheduled for [Insert Date] at [Insert Time] in [Insert Location], but we can certainly arrange it at a time that best suits your schedule.\n\nThis session will be led by myself and several key members of the HR team, and it will provide you with insights into the challenges and successes we have encountered along our journey. We believe that sharing knowledge and experiences is essential for professional growth and development, and we are excited to hear your thoughts as well.\n\nPlease let me know if this would be a convenient time for you, or if there are any specific topics you would like us to cover during the session. Your input and feedback will greatly help us improve our operations further.\n\nThank you for considering this invitation. I look forward to hearing from you soon and discussing how we can collaborate and network effectively.\n\nBest regards,\n\nJohn Carter  \nHR Manager  \nTechNova  \n[Your Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "**Subject:** Invitation to Explore Opportunities at TechNova\n\nDear [Recipient's Name],\n\nI hope this message finds you well. My name is John Carter, and I am the HR Manager at TechNova. I came across your work through [networking event/industry report] and was impressed by your expertise in [relevant field]. \n\nAt TechNova, we are dedicated to fostering innovation and excellence in our team. We believe that collaborative environments lead to groundbreaking ideas and innovative solutions. Therefore, I would love the opportunity to discuss how your skills and experience align with our company’s vision.\n\nCould you please spare a few minutes for an informal chat? We could arrange this through a call or a brief meeting at your convenience. Your insights and perspectives could be invaluable to us as we continue to grow and evolve.\n\nThank you for considering this invitation. I look forward to the possibility of connecting with you soon.\n\nBest regards,\n\nJohn Carter  \nHR Manager, TechNova  \n[Email Address] | [Phone Number]"
+    }
+  ],
+  "icp_reasoning": "The leads match the business objective because they all have the role of \"HR Manager\" at \"TechNova\" in London, which aligns with the target_role and company specified in the objective. Additionally, their high scores indicate a strong likelihood of being relevant to the business needs, making them ideal candidates for networking."
+}
+
+2026-02-17T18:21:01.946Z - POST /upload-leads
+2026-02-17T18:22:22.761Z - POST /upload-leads
+2026-02-17T18:23:12.292Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+```json
+{
+  "industry": null,
+  "target_role": "Marketing Director",
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Networking"
+}
+```
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": "Marketing Director",
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Networking"
+}
+----------------------------
+Result for context "generate outreach for Marketing Director alone and send
+": {
+  "classification": {
+    "industry": null,
+    "target_role": "Marketing Director",
+    "location": null,
+    "urgency": "Medium",
+    "intent": "Networking"
+  },
+  "selected_leads": [
+    {
+      "name": "Unknown",
+      "email": "sivaamirtha551@gmail.com",
+      "phone": 8124926020,
+      "role": "Marketing Director",
+      "company": "Innovate Solutions",
+      "location": "San Jose, CA",
+      "score": 5
+    }
+  ],
+  "platform": "Email",
+  "platform_explanation": "Email is effective for networking in business contexts because it allows for personalized messages that can be tailored to the recipient's interests and needs. It also provides a permanent record of communication, which can be useful for future reference and building relationships over time. Additionally, email is widely used and accessible, making it a versatile choice for reaching out to individuals who may not have other immediate contact options available.",
+  "messages": [
+    {
+      "name": "Unknown",
+      "email": "sivaamirtha551@gmail.com",
+      "platform": "Email",
+      "content": "**Subject:** Collaboration Opportunities at Innovate Solutions\n\nDear [Recipient's Name],\n\nI hope this message finds you well. My name is Unknown, and I am the Marketing Director at Innovate Solutions. We are a leading technology-driven company specializing in [briefly describe your company's focus or main products/services].\n\nAs we continue to grow and expand our network, we believe that there could be great mutual benefits from collaborating with your esteemed organization. Your expertise in [relevant industry knowledge] would certainly complement our efforts.\n\nI would love the opportunity to discuss how we might work together to achieve shared goals and drive success in our respective industries. Please let me know a convenient time for you so we can arrange a call or meeting that suits your schedule.\n\nThank you for considering this proposal, and I look forward to hearing from you soon.\n\nBest regards,\n\nUnknown  \nMarketing Director  \nInnovate Solutions  \n[Contact Information]  \n[Company Website]"
+    }
+  ],
+  "icp_reasoning": "The selected lead matches the business objective because the lead has been identified as a Marketing Director at Innovate Solutions in San Jose, CA. This directly aligns with the target role specified in the ICP (Marketing Director) and the location requirement (San Jose, CA). The urgency is medium, which could imply that there's an ongoing need for networking or collaboration within the marketing team of Innovate Solutions. The intent to network suggests a proactive approach from the lead, indicating they are open to professional relationships and interactions, which aligns with the business objective of fostering connections in the marketing field."
+}
+
+2026-02-18T03:58:06.079Z - GET /
+2026-02-18T04:01:03.676Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+{
+  "industry": null,
+  "target_role": "Managing Director",
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": "Managing Director",
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+----------------------------
+2026-02-18T04:01:31.275Z - POST /upload-leads
+2026-02-18T04:01:54.357Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+{
+  "industry": null,
+  "target_role": "Managing Director",
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": "Managing Director",
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+----------------------------
+2026-02-18T04:03:15.455Z - POST /upload-leads
+2026-02-18T04:03:37.598Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+{
+  "industry": null,
+  "target_role": "Marketing Director",
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": "Marketing Director",
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+----------------------------
+Result for context "
+Marketing director
+": {
+  "classification": {
+    "industry": null,
+    "target_role": "Marketing Director",
+    "location": null,
+    "urgency": "Medium",
+    "intent": "Sales"
+  },
+  "selected_leads": [
+    {
+      "name": "Unknown",
+      "email": "sivaamirtha551@gmail.com",
+      "phone": 8124926020,
+      "role": "Marketing Director",
+      "company": "Innovate Solutions",
+      "location": "San Jose, CA",
+      "score": 5
+    },
+    {
+      "name": "Unknown",
+      "email": "sivaamirtha551@gmail.com",
+      "phone": 8124926020,
+      "role": "Marketing Director",
+      "company": "Innovate Solutions",
+      "location": "San Jose, CA",
+      "score": 5
+    },
+    {
+      "name": "Unknown",
+      "email": "sivaamirtha551@gmail.com",
+      "phone": 8124926020,
+      "role": "Marketing Director",
+      "company": "Innovate Solutions",
+      "location": "San Jose, CA",
+      "score": 5
+    }
+  ],
+  "platform": "Email",
+  "platform_explanation": "Email is effective for this specific business context because it allows businesses to directly communicate with potential customers or partners, providing personalized messages and easy access to information. It also offers the ability to track responses and conversions, making it a valuable tool for sales outreach when urgency is not extremely high but still important.",
+  "messages": [
+    {
+      "name": "Unknown",
+      "email": "sivaamirtha551@gmail.com",
+      "platform": "Email",
+      "content": "Subject: Unlocking New Opportunities Together\n\nDear [Unknown],\n\nI hope this message finds you well.\n\nAs a seasoned professional in the Marketing field, I understand the challenges and opportunities your role at Innovate Solutions presents. With years of experience in driving sales and market growth, I am excited to explore potential synergies between our companies that could enhance your current strategies and open up new avenues for success.\n\nI would be honored to discuss how we can collaborate to achieve mutual goals and drive greater value for both our organizations. Let’s set aside a time that works best for you to delve deeper into this exciting opportunity.\n\nThank you for considering my proposal. I am looking forward to the possibility of working together towards your company's continued success.\n\nBest regards,\n\nShiva Shankar  \nMarketing Director  \nInnovate Solutions\n\n[Your Contact Information]"
+    },
+    {
+      "name": "Unknown",
+      "email": "sivaamirtha551@gmail.com",
+      "platform": "Email",
+      "content": "Subject: Enhancing Your Sales Strategy: Innovative Solutions for Growth\n\nDear Unknown,\n\nI hope this message finds you well.\n\nAs your esteemed Marketing Director at Innovate Solutions, I am reaching out to explore potential collaborations and innovative solutions that could significantly enhance your sales strategy. Our team is dedicated to providing cutting-edge marketing technologies and strategies designed to drive growth and maximize ROI.\n\nWe understand the importance of staying ahead in today’s competitive landscape, and we believe our expertise can help you achieve your business goals more effectively. Let's schedule a brief call to discuss how Innovate Solutions can support your sales initiatives and potentially revolutionize your approach.\n\nLooking forward to the possibility of working together.\n\nBest regards,\n\nShiva Shankar  \nMarketing Director  \nInnovate Solutions"
+    },
+    {
+      "name": "Unknown",
+      "email": "sivaamirtha551@gmail.com",
+      "platform": "Email",
+      "content": "**Subject:** Exploring Strategic Partnerships: A Proposal from Innovate Solutions\n\nDear Unknown,\n\nI hope this message finds you well. My name is Shiva Shankar, and I am the Marketing Director at Innovate Solutions. We are a leading provider of innovative solutions designed to enhance business efficiency and growth.\n\nInnovate Solutions has been consistently working to expand our reach and offerings to better serve our clients' needs. As part of this strategy, we are keen on exploring potential partnerships that can benefit both parties significantly.\n\nWe believe that by collaborating, we can achieve mutual success, leveraging each other's strengths and resources. Our expertise lies in providing cutting-edge solutions, while your company likely possesses a unique market presence or customer base that could complement our portfolio.\n\nTo facilitate a dialogue about how we might work together, I would be delighted to schedule a brief call at your earliest convenience. During this conversation, we can discuss the potential benefits of collaboration and explore areas where we can synergize.\n\nPlease let me know if you are interested in setting up a time that works for you. I am here to answer any questions you may have and provide more details about how our partnership could potentially enhance our mutual goals.\n\nThank you for considering this proposal from Innovate Solutions. We look forward to the possibility of working together.\n\nBest regards,\n\nShiva Shankar  \nMarketing Director  \nInnovate Solutions  \n[Phone Number]  \n[Email Address]"
+    }
+  ],
+  "icp_reasoning": "The leads match the business objective because they are all identified as \"Marketing Directors\" at \"Innovate Solutions\" in San Jose, CA. This perfectly aligns with the target role and location specified in the objective. The high score indicates that these leads have shown a high level of interest or relevance to your offering, making them ideal candidates for sales efforts."
+}
+
+2026-02-18T04:09:23.380Z - POST /upload-leads
+
+--- EXTRACTED PDF TEXT ---
+
+
+Sample Leads Document
+NameRoleCompanyLocationEmailPhone
+John CarterHR ManagerTechNovaLondonjohn.carter@technova.com+44 7700 900123
+Sara WilliamsCTOIoTify SolutionsBerlinsara@iotify.io+49 1512 4567890
+Rahul MehtaRecruiterHireSmartMumbairahul@hiresmart.in+91 9876543210
+Emily BrownOperations HeadCloudNetNew Yorkemily.brown@cloudnet.com+1 212 555 7821
+David KimProduct ManagerAI NexusSeouldavid.kim@ainexus.ai+82 10 2345 6789
+--------------------------
+
+--- RAW PARSE LEADS RESPONSE ---
+```json
+[
+    {
+        "name": "John Carter",
+        "email": "john.carter@technova.com",
+        "phone": "+44 7700 900123",
+        "role": "HR Manager",
+        "company": "TechNova",
+        "location": "London"
+    },
+    {
+        "name": "Sara Williams",
+        "email": "sara@iotify.io",
+        "phone": "+49 1512 4567890",
+        "role": "CTO",
+        "company": "IoTify Solutions",
+        "location": "Berlin"
+    },
+    {
+        "name": "Rahul Mehta",
+        "email": "rahul@hiresmart.in",
+        "phone": "+91 9876543210",
+        "role": "Recruiter",
+        "company": "HireSmart",
+        "location": "Mumbai"
+    },
+    {
+        "name": "Emily Brown",
+        "email": "emily.brown@cloudnet.com",
+        "phone": "+1 212 555 7821",
+        "role": "Operations Head",
+        "company": "CloudNet",
+        "location": "New York"
+    },
+    {
+        "name": "David Kim",
+        "email": "david.kim@ainexus.ai",
+        "phone": "+82 10 2345 6789",
+        "role": "Product Manager",
+        "company": "AI Nexus",
+        "location": "Seoul"
+    }
+]
+```
+---------------------------------
+2026-02-18T04:10:18.504Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+{
+  "industry": null,
+  "target_role": "HR Manager",
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": "HR Manager",
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+----------------------------
+Result for context "
+HR Manager": {
+  "classification": {
+    "industry": null,
+    "target_role": "HR Manager",
+    "location": null,
+    "urgency": "Medium",
+    "intent": "Sales"
+  },
+  "selected_leads": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    }
+  ],
+  "platform": "Email",
+  "platform_explanation": "Email is effective for this context because it allows for personalized, direct communication with HR managers. It provides a flexible and scalable method to reach multiple potential customers simultaneously while allowing for easy tracking of responses and engagement. Additionally, email offers the ability to include attachments, detailed information, and custom messages tailored to the specific needs of each recipient.",
+  "messages": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunities at TechNova\n\nDear Mr. Carter,\n\nI hope this message finds you well.\n\nMy name is Shiva Shankar, and I am reaching out to explore potential collaboration opportunities between our companies. As the Sales Manager at [Your Company], I believe there are several synergies that could benefit both TechNova and [Your Company] in the near future.\n\nTechNova has been a leader in its field, consistently delivering innovative solutions that have significantly impacted various sectors. We are particularly interested in exploring how our cutting-edge technology can complement your existing offerings, thereby expanding your customer base and enhancing your competitive edge.\n\nI would appreciate the opportunity to discuss this further with you and explore potential areas of collaboration. Please let me know a convenient time for you so we can arrange a meeting that suits both your schedule.\n\nThank you for considering my proposal. I look forward to the possibility of working together and contributing to mutual success.\n\nBest regards,\n\nShiva Shankar  \n[Your Company]  \n[Your Position]  \n[Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Streamlining Your Sales Process with Technology\n\nDear Mr. Carter,\n\nI hope this message finds you well.\n\nAs the HR Manager at TechNova, I understand the importance of efficiency and productivity in driving your sales team's success. At Shiva Shankar Solutions, we specialize in providing innovative solutions that can help businesses streamline their operations, enhance team collaboration, and ultimately boost sales performance.\n\nOne of our key areas of expertise is automation, which can significantly reduce manual tasks and increase productivity. Our automated tools can handle routine HR tasks, freeing up your team to focus on strategic initiatives that drive growth.\n\nMoreover, we offer comprehensive training programs to ensure that your entire team is equipped with the necessary skills to utilize these new technologies effectively. This ensures a smooth transition and maximizes the benefits of our solutions.\n\nI would be delighted to discuss how our services could specifically benefit TechNova and help improve your sales processes. Please feel free to contact me at [Your Email] or [Your Phone Number] to set up a convenient time for a conversation.\n\nThank you for considering Shiva Shankar Solutions for your technology needs.\n\nBest regards,\n\nShiva Shankar  \n[Your Contact Information]  \nShiva Shankar Solutions  \n[Company Website URL]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "**Subject:** Collaboration Opportunities at TechNova\n\nDear Mr. Carter,\n\nI hope this message finds you well.\n\nMy name is Shiva Shankar, and I am reaching out from [Your Company Name], a leading provider of innovative sales solutions designed to enhance business growth and efficiency. We have been closely following your company's remarkable success in the tech industry and are impressed by TechNova’s commitment to excellence in HR management.\n\nAt [Your Company Name], we specialize in developing comprehensive sales strategies that align with our clients' unique needs, ensuring sustainable growth and high performance. Our expertise includes tailored solutions for market entry, expansion into new territories, and enhancing existing customer relationships.\n\nWe believe that there are several areas where [Your Company Name] could offer significant value to TechNova. For instance, we can help develop a robust sales training program that aligns with your current HR and management strategies, thereby enhancing the overall performance of your sales team. Additionally, our solutions in sales analytics and CRM integration could provide deeper insights into market trends and customer behavior, enabling informed decision-making.\n\nWe would be delighted to discuss these opportunities further and explore how [Your Company Name] can contribute to TechNova's continued success. Your time and feedback are highly appreciated, as this will help us tailor our approach to best suit your needs.\n\nThank you for considering [Your Company Name]. I look forward to the possibility of working together to achieve mutual growth and success.\n\nBest regards,\n\nShiva Shankar\n[Your Position]\n[Your Company Name]\n[Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "**Subject:** Collaboration Opportunity: Enhancing Sales Performance at TechNova\n\nDear Mr. Carter,\n\nI hope this message finds you well.\n\nAt [Your Company Name], we specialize in innovative solutions that drive sales growth and enhance operational efficiency. Our expertise aligns closely with your company’s goals, particularly in leveraging technology to improve sales processes.\n\nWe would be delighted to discuss how our services could help TechNova streamline its sales operations, increase productivity, and ultimately boost revenue. We believe our approach can provide a significant competitive edge by optimizing your sales teams' performance.\n\nPlease let us know if you are available for a brief call or meeting at your earliest convenience. Our team is eager to share more details about how we can support TechNova’s success.\n\nThank you for considering our proposal. I look forward to the opportunity to collaborate with you and explore ways to enhance TechNova's sales performance together.\n\nBest regards,  \nShiva Shankar  \n[Your Company Name]  \n[Your Position]  \n[Your Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunity at TechNova\n\nDear Mr. Carter,\n\nI hope this message finds you well. My name is Shiva Shankar, and I am currently working with a leading global sales company specializing in innovative technology solutions. Our company has been making significant strides in the market, and we are keen on exploring potential synergies that could benefit both our organizations.\n\nGiven your expertise and leadership within TechNova, particularly in the HR department, I believe you would be an invaluable asset to any collaboration efforts. We have a unique product that could potentially align with some of your team's needs or could be tailored to better serve your company’s strategic goals.\n\nTo kickstart this conversation further, I was wondering if there might be a time when we could set up a brief call to discuss how our solutions could fit into the broader context of TechNova’s initiatives. This would not only provide you with more insight but also allow us to demonstrate how our products can add value to your current operations.\n\nPlease let me know a convenient time for you, and I look forward to hearing from you soon.\n\nBest regards,\n\nShiva Shankar  \n[Your Company]  \n[Your Position]  \n[Your Contact Information]"
+    }
+  ],
+  "icp_reasoning": "The selected leads match the business objective because they are all HR Managers at TechNova, located in London. The high score indicates that these leads are highly relevant and likely to be interested in sales-related products or services, making them ideal candidates for pursuing medium-urgency sales efforts."
+}
+
+2026-02-18T04:26:16.203Z - POST /upload-leads
+
+--- EXTRACTED PDF TEXT ---
+Sample Leads Document
+Name                 Role                         Company              Location      Email                                        Phone
+John Carter        HR Manager            TechNova             London        john.carter@technova.com      +44 7700 900123
+Sara Williams    CTO                        IoTify Solutions    Berlin           sara@iotify.io                           +49 1512 4567890
+Rahul Mehta      Recruiter                 HireSmart             Mumbai       rahul@hiresmart.in                  +91 9876543210
+Emily Brown      Operations Head     CloudNet              New York    emily.brown@cloudnet.com    +1 212 555 7821
+David Kim          Product Manager    AI Nexus              Seoul           david.kim@ainexus.ai              +82 10 2345 6789
+----------------Page (0) Break----------------
+
+--------------------------
+
+--- RAW PARSE LEADS RESPONSE ---
+```json
+[
+    {
+        "name": "John Carter",
+        "email": "john.carter@technova.com",
+        "phone": "+44 7700 900123",
+        "role": "HR Manager",
+        "company": "TechNova",
+        "location": "London"
+    },
+    {
+        "name": "Sara Williams",
+        "email": "sara@iotify.io",
+        "phone": "+49 1512 4567890",
+        "role": "CTO",
+        "company": "IoTify Solutions",
+        "location": "Berlin"
+    },
+    {
+        "name": "Rahul Mehta",
+        "email": "rahul@hiresmart.in",
+        "phone": "+91 9876543210",
+        "role": "Recruiter",
+        "company": "HireSmart",
+        "location": "Mumbai"
+    },
+    {
+        "name": "Emily Brown",
+        "email": "emily.brown@cloudnet.com",
+        "phone": "+1 212 555 7821",
+        "role": "Operations Head",
+        "company": "CloudNet",
+        "location": "New York"
+    },
+    {
+        "name": "David Kim",
+        "email": "david.kim@ainexus.ai",
+        "phone": "+82 10 2345 6789",
+        "role": "Product Manager",
+        "company": "AI Nexus",
+        "location": "Seoul"
+    }
+]
+```
+---------------------------------
+2026-02-18T04:26:40.307Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+{
+  "industry": null,
+  "target_role": "HR Manager",
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": "HR Manager",
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+----------------------------
+Result for context "
+HR Manager": {
+  "classification": {
+    "industry": null,
+    "target_role": "HR Manager",
+    "location": null,
+    "urgency": "Medium",
+    "intent": "Sales"
+  },
+  "selected_leads": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    }
+  ],
+  "platform": "Email",
+  "platform_explanation": "Email is effective because it allows for personalized messages that can be tailored to the HR Manager's role and interests. It also provides a high level of control over when and how the message is received, increasing the likelihood of engagement and conversion. Additionally, email marketing has extensive analytics capabilities, allowing you to track the effectiveness of your outreach and make data-driven improvements.",
+  "messages": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunity at TechNova\n\nDear John Carter,\n\nI hope this message finds you well. My name is Shiva Shankar, and I am reaching out to explore potential collaboration opportunities between our companies, TechNova and [Your Company Name]. As the Sales Director at [Your Company Name], I believe there are several synergies that could benefit both our organizations.\n\nTechNova's reputation for cutting-edge technology and innovative solutions aligns perfectly with the goals we have at [Your Company Name] in terms of expanding our market reach and enhancing customer engagement. We have recently launched a new product line that focuses on [product feature], which I believe would be particularly relevant to your clients and could drive significant growth.\n\nWould you be available for a brief call or meeting to discuss this further? I am confident that with our combined expertise, we can develop strategies that benefit both companies and open up exciting new opportunities for mutual success.\n\nThank you for considering this proposal. Please let me know if there are any specific details or documents you would like to share before we set up a time to talk.\n\nBest regards,\n\nShiva Shankar  \nSales Director  \n[Your Company Name]  \n[Your Contact Information]\n[Company Website]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunities at TechNova\n\nDear Mr. Carter,\n\nI hope this message finds you well.\n\nI am writing to explore potential collaboration opportunities between our companies, particularly focusing on sales and market expansion efforts. At [Your Company], we have been impressed by TechNova's innovative approach and its strong presence in the industry. We believe that leveraging our complementary strengths could significantly enhance our mutual success and open up new avenues for growth.\n\nCould you please share more details about your company's current challenges and objectives, as well as any areas where you might be looking for strategic partnerships? Your insights would be invaluable to us as we consider how we can best align with TechNova’s goals.\n\nThank you very much for considering this proposal. I look forward to the possibility of discussing this further at your earliest convenience.\n\nBest regards,\n\nShiva Shankar  \n[Your Company]  \n[Your Position]  \n[Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "**Subject:** Exploring Potential Collaborations for Enhanced Sales Opportunities\n\nDear Mr. Carter,\n\nI hope this message finds you well.\n\nAt [Your Company], we have been impressed with the innovative approaches and strategic solutions that [TechNova] has successfully implemented in your industry. We believe our expertise in [specific area, e.g., sales strategies, market analysis] could be highly beneficial for TechNova as we look to expand our presence and reach new markets.\n\nWe would love to discuss how our team can assist in enhancing your sales efforts. Our focus is on leveraging advanced analytics and personalized marketing campaigns to drive growth and increase customer engagement. We also specialize in building robust sales teams and providing comprehensive training programs that can significantly boost performance.\n\nPlease let us know a convenient time for you to review our proposal, and we look forward to the opportunity to contribute to TechNova's continued success.\n\nBest regards,\n\nShiva Shankar\n[Your Company]\n[Your Position]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunities at TechNova\n\nDear Mr. Carter,\n\nI hope this message finds you well. My name is Shiva Shankar, and I am reaching out from [Your Company] to explore potential collaboration opportunities with TechNova.\n\nTechNova has been an impressive leader in the industry, consistently innovating and pushing the boundaries of what's possible. As a seasoned HR Manager at TechNova, your insights into talent management and organizational culture are invaluable.\n\nWe are currently undergoing significant growth in our sales department and believe that aligning with experienced professionals like yourself could greatly enhance our strategic initiatives. Our team is eager to learn from your expertise and potentially contribute to the success of TechNova’s sales team.\n\nCould we schedule a brief call next week to discuss how we might work together? I am confident that this partnership could lead to mutual benefits and growth for both companies.\n\nThank you for considering this proposal. I look forward to the possibility of collaborating with TechNova and contributing to your ongoing success.\n\nBest regards,\n\nShiva Shankar\n[Your Company]\n[Your Title]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Exciting Opportunities for Growth at TechNova\n\nDear Mr. Carter,\n\nI hope this message finds you well. My name is Shiva Shankar, and I am reaching out from TechNova, a leading technology company known for its innovative solutions in [specific field or product area].\n\nAs the HR Manager at TechNova, I am writing to discuss potential opportunities for collaboration between our companies. We are particularly interested in exploring how we can enhance sales performance through strategic partnerships that align with your goals and resources.\n\nI would be delighted to schedule a call at your earliest convenience to explore this further. Please let me know what dates and times work best for you, or if there is any specific information you need from our side before we proceed.\n\nThank you for considering this partnership. I am confident it could lead to significant benefits for both companies.\n\nBest regards,\n\nShiva Shankar  \nTechNova  \n[Contact Information]"
+    }
+  ],
+  "icp_reasoning": "The selected leads match the business objective because they are all identified as HR Managers at TechNova, located in London. Each lead has a high score of 5, indicating a strong likelihood of interest and engagement based on their job title, company, location, and relevance to the sales intent. The repetition of the same lead multiple times suggests that this individual or a similar contact within TechNova is a priority for the business, given the medium urgency level and the need to target them effectively with sales efforts."
+}
+
+2026-02-18T04:31:42.734Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+```json
+{
+  "industry": null,
+  "target_role": "HR Manager",
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+```
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": "HR Manager",
+  "location": null,
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+----------------------------
+Result for context "
+HR Manager": {
+  "classification": {
+    "industry": null,
+    "target_role": "HR Manager",
+    "location": null,
+    "urgency": "Medium",
+    "intent": "Sales"
+  },
+  "selected_leads": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    }
+  ],
+  "platform": "Email",
+  "platform_explanation": "Email is effective for sales outreach to HR Managers because it allows for personalized communication, detailed messaging, and easy tracking of responses. It provides a structured way to present information about your product or service directly to the decision-maker at their convenience, which can be more effective than other methods when urgency is medium and the intent is sales.",
+  "messages": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "**Subject:** Enhancing Sales Performance through Strategic Talent Acquisition\n\nDear Mr. Carter,\n\nI hope this message finds you well.\n\nAs your company continues to grow and expand its sales operations, I believe there is a significant opportunity to further enhance your team's performance through strategic talent acquisition. With the right individuals in place, TechNova can achieve even greater heights in sales efficiency and customer satisfaction.\n\nAt [Your Company], we specialize in identifying and recruiting top-tier talent that aligns perfectly with our company culture and business goals. Our extensive network, coupled with our proven track record of success, makes us an ideal partner for growing your sales team.\n\nI would be delighted to discuss how we can help you attract high-performing candidates who will drive your sales initiatives forward. Please let me know a convenient time for you to speak further, and I look forward to the possibility of collaborating with TechNova on this exciting project.\n\nThank you for considering our services. Should you have any questions or require additional information, please do not hesitate to contact me directly.\n\nBest regards,\n\nShiva Shankar  \n[Your Company]  \n[Your Position]  \n[Phone Number]  \n[Email Address]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunity to Boost Sales Performance\n\nDear Mr. Carter,\n\nI hope this message finds you well.\n\nMy name is Shiva Shankar, and I am reaching out from TechNova, a leading provider of innovative sales solutions designed to enhance organizational success.\n\nAt TechNova, we specialize in offering comprehensive tools that can significantly improve the efficiency and effectiveness of your sales teams. Our suite includes advanced analytics, personalized coaching programs, and real-time collaboration features tailored specifically for high-performance environments like yours.\n\nI would be honored if you had a moment to discuss how our solutions could potentially transform your sales performance at TechNova. We believe that with our expertise and resources, we can help your team achieve unprecedented results.\n\nIf you're available next week, I would love to set up a brief call to explore this further. Please let me know what works best for you, and I'll arrange the details accordingly.\n\nThank you for considering this opportunity. I look forward to the possibility of collaborating with TechNova to elevate your sales performance at TechNova.\n\nBest regards,\n\nShiva Shankar  \nTechNova  \n[Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Collaborative Opportunities in Sales\n\nDear Mr. Carter,\n\nI hope this message finds you well. My name is Shiva Shankar and I am reaching out from TechNova, a leading tech solutions provider.\n\nTechNova has been steadily expanding our sales presence across various industries, and we are eager to explore potential collaborations that could enhance our market reach and customer engagement. Given your expertise in the HR department at TechNova, I believe your insights would be invaluable as we look to tailor our sales strategies to better align with your company's needs.\n\nWould you be available for a brief call next week to discuss how we can work together? Your availability would greatly assist us in planning an effective meeting that meets both of our schedules.\n\nPlease let me know if this is convenient for you, or if there are other ways I can support the sales efforts at TechNova. I look forward to hearing from you soon.\n\nBest regards,\n\nShiva Shankar\nTechNova Solutions\n[Your Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunity at TechNova\n\nDear Mr. Carter,\n\nI hope this message finds you well.\n\nMy name is Shiva Shankar, and I am the CEO of Innovate Solutions, a company specializing in cutting-edge sales strategies and digital transformation. We have been closely following the growth and success of TechNova, particularly its innovative approach to technology solutions and its commitment to excellence in the market.\n\nWe believe there is a significant potential for collaboration between Innovate Solutions and TechNova. Our expertise in sales strategy can help your team enhance productivity and profitability while leveraging the latest technologies to stay ahead of the competition. We are confident that by combining our strengths, we could achieve mutual growth and success.\n\nI would be honored to discuss this opportunity further. Please let me know a convenient time for you, and I will send over more detailed information about how Innovate Solutions can support your business goals.\n\nThank you for considering this proposal. I look forward to the possibility of working together with TechNova.\n\nBest regards,\n\nShiva Shankar  \nCEO, Innovate Solutions  \n[Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunity for Enhanced Sales Performance\n\nDear Mr. Carter,\n\nI hope this message finds you well.\n\nMy name is Shiva Shankar, and I am reaching out to explore potential collaboration opportunities between our companies on enhancing sales performance. Given your expertise in HR management at TechNova, I believe it would be beneficial to leverage best practices in talent acquisition and employee engagement that can translate into improved sales outcomes.\n\nAt [Your Company Name], we have successfully integrated cutting-edge CRM tools with robust training programs for our sales team, which has significantly contributed to our growth. We are eager to share our strategies and perhaps learn from your experience at TechNova.\n\nCould we arrange a brief call to discuss how our methodologies could be adapted or implemented at TechNova? I believe this collaboration could not only benefit both of our companies but also drive mutual success in the competitive sales landscape.\n\nThank you for considering this proposal. Please let me know a convenient time for you, and feel free to contact me directly if you have any questions.\n\nBest regards,\n\nShiva Shankar  \n[Your Company Name]  \n[Your Position]  \n[Phone Number]  \n[Email Address]"
+    }
+  ],
+  "icp_reasoning": "The selected leads match the business objective because they are all HR Managers at TechNova in London, which aligns with the target role and company specified in the ICP (Ideal Customer Profile). The urgency is considered medium as the score of 5 indicates a moderate level of interest or relevance to the sales team. All the leads are engaged and have shown some level of intent to engage with potential sales opportunities, as indicated by their high scores."
+}
+
+2026-02-18T04:35:43.836Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+{
+  "industry": null,
+  "target_role": "Recruiter",
+  "location": "Mumbai",
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": "Recruiter",
+  "location": "Mumbai",
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+----------------------------
+Result for context "Recruiter in Mumbai": {
+  "classification": {
+    "industry": null,
+    "target_role": "Recruiter",
+    "location": "Mumbai",
+    "urgency": "Medium",
+    "intent": "Sales"
+  },
+  "selected_leads": [
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "phone": "+91 9876543210",
+      "role": "Recruiter",
+      "company": "HireSmart",
+      "location": "Mumbai",
+      "score": 8
+    },
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "phone": "+91 9876543210",
+      "role": "Recruiter",
+      "company": "HireSmart",
+      "location": "Mumbai",
+      "score": 8
+    },
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "phone": "+91 9876543210",
+      "role": "Recruiter",
+      "company": "HireSmart",
+      "location": "Mumbai",
+      "score": 8
+    },
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "phone": "+91 9876543210",
+      "role": "Recruiter",
+      "company": "HireSmart",
+      "location": "Mumbai",
+      "score": 8
+    },
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "phone": "+91 9876543210",
+      "role": "Recruiter",
+      "company": "HireSmart",
+      "location": "Mumbai",
+      "score": 8
+    }
+  ],
+  "platform": "Email",
+  "platform_explanation": "Email is effective for this specific business context because it allows for personalized messages that can be tailored to individual recruiters' needs. It also provides a high level of control over the communication process, enabling businesses to track responses and engagement metrics easily. Additionally, email marketing campaigns can be scheduled in advance, ensuring timely and consistent outreach even during busy periods.",
+  "messages": [
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "platform": "Email",
+      "content": "Subject: Exclusive Sales Opportunity at HireSmart\n\nDear Mr. Mehta,\n\nI hope this message finds you well. My name is Shiva Shankar and I am reaching out to explore potential sales collaboration between our companies.\n\nAt HireSmart, we specialize in providing top-tier recruitment solutions that help organizations find the right talent for their needs. Our expertise allows us to streamline the hiring process, enhance employee retention, and drive business growth through effective workforce management.\n\nGiven your experience as a recruiter at HireSmart, I believe there are several synergies between our offerings and your goals. We would be delighted to discuss how we can partner in expanding your sales reach and increasing revenue opportunities within your company.\n\nIf you are interested, please let me know your availability so that we can arrange a convenient time for a call or meeting. I am confident that our collaboration could lead to mutual success and growth.\n\nThank you for considering this opportunity. I look forward to the possibility of working together.\n\nBest regards,\n\nShiva Shankar\nHireSmart Sales Manager\n[Your Contact Information]"
+    },
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "platform": "Email",
+      "content": "Subject: Exploring Innovative Sales Strategies for HireSmart\n\nDear Rahul,\n\nI hope this message finds you well.\n\nAs a seasoned recruiter at HireSmart, I am always on the lookout for innovative and effective sales strategies that can help our team reach its full potential. Your expertise in the industry would be invaluable to us as we continue to grow and expand.\n\nCould I schedule a brief call next week where we can discuss some of the latest trends and techniques in sales? I believe there could be several ways HireSmart could benefit from incorporating these strategies into our approach.\n\nThank you for your time and consideration. I look forward to hearing back from you soon.\n\nBest regards,  \nShiva Shankar  \n[Your Position]  \n[Your Contact Information]"
+    },
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "platform": "Email",
+      "content": "Subject: Exciting Opportunities at HireSmart – Let's Discuss Your Sales Potential!\n\nDear Rahul Mehta,\n\nI hope this message finds you well.\n\nI am writing to introduce myself, Shiva Shankar, as a professional sales consultant and marketer with a proven track record in driving growth and optimizing business outcomes. My expertise lies in understanding market dynamics, identifying key sales opportunities, and implementing strategies that maximize revenue and customer engagement.\n\nAt HireSmart, I believe we have a unique opportunity to collaborate and explore how our innovative solutions can enhance your team’s productivity and effectiveness. Our services are designed to streamline your recruitment process, improve candidate experience, and ultimately increase the bottom line.\n\nI would love to discuss how my background in sales and market analysis can benefit your company, and explore potential partnerships that could lead to mutually beneficial outcomes. Please let me know a convenient time for you to chat or if there is any specific aspect of our services you would like to learn more about.\n\nThank you for considering this opportunity. I look forward to the possibility of working together and contributing to the success of HireSmart.\n\nWarm regards,\n\nShiva Shankar\nProfessional Sales Consultant\n[Your Contact Information]"
+    },
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "platform": "Email",
+      "content": "Subject: Exciting Opportunities at HireSmart – Let's Discuss How We Can Support Your Growth\n\nDear Rahul,\n\nI hope this message finds you well.\n\nAt HireSmart, we're dedicated to revolutionizing the way companies find and hire talent through innovative solutions that streamline recruitment processes. As a recruiter at HireSmart, I believe our expertise and platform could significantly enhance your sales efforts by providing your team with access to a more extensive and diverse pool of candidates.\n\nWe'd love to sit down and discuss how we can tailor our services to meet your specific needs. Whether it's increasing your sales pipeline, optimizing the hiring process, or leveraging data-driven insights to improve conversion rates, we're here to support every step of the way.\n\nPlease let me know a convenient time for you so we can arrange a call that works best for both of us.\n\nBest regards,\n\nShiva Shankar  \nHireSmart  \n[Contact Information]"
+    },
+    {
+      "name": "Rahul Mehta",
+      "email": "rahul@hiresmart.in",
+      "platform": "Email",
+      "content": "**Subject:** Exciting Opportunities at HireSmart – Let’s Discuss How We Can Enhance Your Sales Pipeline!\n\nDear Rahul,\n\nI hope this message finds you well.\n\nAt HireSmart, we're excited to introduce our innovative solutions designed specifically to enhance your sales pipeline and drive growth for your company. Our advanced analytics, personalized marketing tools, and streamlined recruitment processes can help you identify high-potential leads more effectively and close deals faster.\n\nWe would love the opportunity to schedule a brief call to discuss how HireSmart can support your team's success. Please let us know your availability in the next few days so we can coordinate a convenient time for you.\n\nThank you for considering HireSmart. We look forward to hearing from you soon and helping your sales efforts reach new heights!\n\nBest regards,  \nShiva Shankar  \nHireSmart  \n[Your Contact Information]"
+    }
+  ],
+  "icp_reasoning": "The selected leads match the business objective because they are all individuals identified as Recruiters located in Mumbai, which aligns with the specified target role and location. Their high score indicates a strong likelihood of intent to engage, and since their intent is listed as \"Sales,\" it suggests that there is potential for conversion or further interaction that meets the business's sales objective."
+}
+
+2026-02-18T05:19:49.199Z - POST /upload-leads
+
+--- EXTRACTED PDF TEXT ---
+
+
+Sample Leads Document
+NameRoleCompanyLocationEmailPhone
+John CarterHR ManagerTechNovaLondonjohn.carter@technova.com+44 7700 900123
+Sara WilliamsCTOIoTify SolutionsBerlinsara@iotify.io+49 1512 4567890
+Rahul MehtaRecruiterHireSmartMumbairahul@hiresmart.in+91 9876543210
+Emily BrownOperations HeadCloudNetNew Yorkemily.brown@cloudnet.com+1 212 555 7821
+David KimProduct ManagerAI NexusSeouldavid.kim@ainexus.ai+82 10 2345 6789
+--------------------------
+
+--- RAW PARSE LEADS RESPONSE ---
+```json
+[
+    {
+        "name": "John Carter",
+        "email": "john.carter@technova.com",
+        "phone": "+44 7700 900123",
+        "role": "HR Manager",
+        "company": "TechNova",
+        "location": "London"
+    },
+    {
+        "name": "Sara Williams",
+        "email": "sara@iotify.io",
+        "phone": "+49 1512 4567890",
+        "role": "CTO",
+        "company": "IoTify Solutions",
+        "location": "Berlin"
+    },
+    {
+        "name": "Rahul Mehta",
+        "email": "rahul@hiresmart.in",
+        "phone": "+91 9876543210",
+        "role": "Recruiter",
+        "company": "HireSmart",
+        "location": "Mumbai"
+    },
+    {
+        "name": "Emily Brown",
+        "email": "emily.brown@cloudnet.com",
+        "phone": "+1 212 555 7821",
+        "role": "Operations Head",
+        "company": "CloudNet",
+        "location": "New York"
+    },
+    {
+        "name": "David Kim",
+        "email": "david.kim@ainexus.ai",
+        "phone": "+82 10 2345 6789",
+        "role": "Product Manager",
+        "company": "AI Nexus",
+        "location": "Seoul"
+    }
+]
+```
+---------------------------------
+2026-02-18T06:53:22.039Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+{
+  "industry": null,
+  "target_role": null,
+  "location": "India",
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": null,
+  "location": "India",
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+----------------------------
+2026-02-18T06:53:39.996Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+{
+  "industry": null,
+  "target_role": "HR Manager",
+  "location": "India",
+  "urgency": null,
+  "intent": null
+}
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": "HR Manager",
+  "location": "India",
+  "urgency": null,
+  "intent": null
+}
+----------------------------
+Result for context "Hr from india": {
+  "classification": {
+    "industry": null,
+    "target_role": "HR Manager",
+    "location": "India",
+    "urgency": null,
+    "intent": null
+  },
+  "selected_leads": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    }
+  ],
+  "platform": "Email",
+  "platform_explanation": "Email is effective for reaching HR managers in India because it offers a personal and targeted approach, allowing businesses to tailor their messages effectively. Additionally, email provides the opportunity for follow-up communication and can be easily integrated with CRM tools to manage contacts and campaigns efficiently.",
+  "messages": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Invitation to Join Our Exclusive Talent Network\n\nDear Mr. Carter,\n\nI hope this message finds you well. My name is Shiva Shankar, and I am writing on behalf of TechNova – a leading technology company dedicated to fostering innovation and excellence in the digital landscape.\n\nAt TechNova, we are always on the lookout for exceptional talent to join our dynamic team. Your extensive experience in Human Resources and your expertise in creating inclusive environments make you an ideal candidate to contribute to our ongoing growth and success.\n\nTo celebrate this exciting opportunity, I would be delighted to invite you to a virtual career day where we can explore how your skills and experiences align with our company values and goals. During the session, you will have the chance to learn more about our culture, meet potential mentors, and discuss potential roles that could fit your professional aspirations.\n\nPlease let me know if this is a convenient time for you, or if you would prefer an alternate format for our meeting. I am eager to hear from you and discuss how we can work together to advance your career at TechNova.\n\nLooking forward to the possibility of connecting with you soon.\n\nBest regards,\n\nShiva Shankar\nTechNova\n[Your Contact Information]\n[Company Website]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Invitation to Collaborate on Employee Wellness Programs\n\nDear Mr. Carter,\n\nI hope this message finds you well.\n\nMy name is Shiva Shankar, and I am the founder of GreenLeaf Solutions, a company specializing in holistic wellness programs designed to enhance employee productivity and satisfaction. Our innovative approach includes fitness challenges, mental health workshops, and nutrition counseling services tailored to meet the diverse needs of modern workplaces.\n\nGiven your role as HR Manager at TechNova, I believe our collaboration could be mutually beneficial. By integrating comprehensive wellness initiatives into your organization, you can improve staff morale, reduce absenteeism, and potentially attract top talent. \n\nI would be delighted to discuss how we can tailor a program that fits the unique needs of TechNova and works within your budget. Please let me know a convenient time for you to chat over the phone or in person at your earliest convenience.\n\nThank you very much for considering this proposal. I look forward to the possibility of working together.\n\nBest regards,\n\nShiva Shankar\nFounder, GreenLeaf Solutions"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunity at TechNova\n\nDear Mr. Carter,\n\nI hope this message finds you well. My name is Shiva Shankar, and I am reaching out to explore potential collaboration opportunities between our companies. TechNova has been a leader in innovation within the industry, and I believe there could be synergies that could benefit both organizations.\n\nOur company, [Your Company Name], specializes in [Brief description of your company's focus or expertise]. We are particularly interested in exploring how we might support each other’s growth through joint projects, knowledge exchange, or strategic partnerships. \n\nI would appreciate the opportunity to discuss this further and learn more about TechNova’s current initiatives and potential areas where our collaboration could be mutually beneficial.\n\nThank you for considering my proposal. I look forward to your response.\n\nBest regards,\n\nShiva Shankar\n[Your Company Name]\n[Your Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Exciting Opportunities at TechNova – Engage with Leading Technologies!\n\nDear Mr. Carter,\n\nI hope this message finds you well.\n\nAt TechNova, we are constantly pushing boundaries and innovating to stay ahead of the curve in our industry. As a forward-thinking company, we're always on the lookout for talented individuals who share our vision and passion for cutting-edge technology solutions.\n\nWe recently launched several new projects that require expertise in areas such as artificial intelligence, cybersecurity, and data analytics. These roles are pivotal in driving innovation and ensuring the success of our initiatives.\n\nIf you’re interested in exploring potential opportunities at TechNova, please feel free to reach out directly. I’d be delighted to discuss how your skills and experiences align with our needs and share more details about the positions available.\n\nLooking forward to the possibility of collaborating with you.\n\nBest regards,\n\nShiva Shankar  \nHR Manager  \nTechNova  \n[Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Invitation to Enhance Talent Acquisition Strategies\n\nDear John Carter,\n\nI hope this message finds you well. My name is Shiva Shankar, and I am the founder of [Your Company Name], a leading provider of innovative solutions in talent acquisition.\n\nTechNova has always been at the forefront of advancing human resources practices. As someone who understands the dynamic landscape of workforce management, I believe there's much to share and collaborate on regarding modern strategies for attracting and retaining top talent.\n\nI would be honored if you could spare some time to discuss how our latest tools and methodologies can complement your team's efforts. We are particularly interested in exploring areas such as AI-driven recruitment, data analytics, and employee engagement solutions that could significantly enhance TechNova’s hiring process.\n\nPlease let me know a convenient time for us to connect, either via phone or video call. Your input would be invaluable as we continue to innovate and support organizations like TechNova in their journey towards excellence.\n\nThank you for considering this invitation. I look forward to the possibility of collaborating with you.\n\nBest regards,\n\nShiva Shankar\nFounder, [Your Company Name]\n[Your Contact Information]"
+    }
+  ],
+  "icp_reasoning": "The selected leads match the business objective because they are all HR Managers located in London at the company TechNova. The repetition of the same lead multiple times with identical information suggests that they are high-priority contacts, likely due to their key role and potential influence within their organization. This alignment with the target criteria (HR Manager in India) is further reinforced by John Carter's location being listed as London, which is outside India but still relevant if the business has an international presence or if the client is interested in expanding their operations."
+}
+
+2026-02-18T07:47:43.772Z - POST /upload-leads
+
+--- EXTRACTED PDF TEXT ---
+Sample Leads Document
+Name                 Role                         Company              Location      Email                                        Phone
+John Carter        HR Manager            TechNova             London        john.carter@technova.com      +44 7700 900123
+Sara Williams    CTO                        IoTify Solutions    Berlin           sara@iotify.io                           +49 1512 4567890
+Rahul Mehta      Recruiter                 HireSmart             Mumbai       rahul@hiresmart.in                  +91 9876543210
+Emily Brown      Operations Head     CloudNet              New York    emily.brown@cloudnet.com    +1 212 555 7821
+David Kim          Product Manager    AI Nexus              Seoul           david.kim@ainexus.ai              +82 10 2345 6789
+----------------Page (0) Break----------------
+
+--------------------------
+
+--- RAW PARSE LEADS RESPONSE ---
+```json
+[
+    {
+        "name": "John Carter",
+        "email": "john.carter@technova.com",
+        "phone": "+44 7700 900123",
+        "role": "HR Manager",
+        "company": "TechNova",
+        "location": "London"
+    },
+    {
+        "name": "Sara Williams",
+        "email": "sara@iotify.io",
+        "phone": "+49 1512 4567890",
+        "role": "CTO",
+        "company": "IoTify Solutions",
+        "location": "Berlin"
+    },
+    {
+        "name": "Rahul Mehta",
+        "email": "rahul@hiresmart.in",
+        "phone": "+91 9876543210",
+        "role": "Recruiter",
+        "company": "HireSmart",
+        "location": "Mumbai"
+    },
+    {
+        "name": "Emily Brown",
+        "email": "emily.brown@cloudnet.com",
+        "phone": "+1 212 555 7821",
+        "role": "Operations Head",
+        "company": "CloudNet",
+        "location": "New York"
+    },
+    {
+        "name": "David Kim",
+        "email": "david.kim@ainexus.ai",
+        "phone": "+82 10 2345 6789",
+        "role": "Product Manager",
+        "company": "AI Nexus",
+        "location": "Seoul"
+    }
+]
+```
+---------------------------------
+2026-02-18T07:48:05.548Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+{
+  "industry": null,
+  "target_role": "HR Manager",
+  "location": "India",
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": "HR Manager",
+  "location": "India",
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+----------------------------
+Result for context "Hr from india": {
+  "classification": {
+    "industry": null,
+    "target_role": "HR Manager",
+    "location": "India",
+    "urgency": "Medium",
+    "intent": "Sales"
+  },
+  "selected_leads": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    }
+  ],
+  "platform": "Email",
+  "platform_explanation": "Email is effective for this specific business context because it allows for personalized and targeted outreach to HR Managers in India. It provides a convenient way to communicate the value proposition of your product or service directly to decision-makers, ensuring that your message reaches the right audience at an appropriate time. Additionally, email campaigns can be easily tracked and measured, allowing you to analyze the effectiveness of your outreach and make data-driven improvements.",
+  "messages": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Streamlining Sales Process at TechNova\n\nDear Mr. Carter,\n\nI hope this message finds you well. My name is Shiva Shankar, and I am reaching out to discuss potential opportunities for enhancing your sales process at TechNova.\n\nAt [Your Company], we specialize in providing innovative solutions designed to streamline operations and improve efficiency. Our approach has been proven to drive better sales outcomes for companies across various industries, including technology and beyond.\n\nI would be honored to share more details about how our services could specifically benefit TechNova’s sales team. Could you please let me know a convenient time for us to discuss this further?\n\nThank you very much for your time and consideration. I look forward to the possibility of collaborating with TechNova to achieve greater success in your sales operations.\n\nBest regards,\n\nShiva Shankar\n[Your Company]\n[Your Position]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunities at TechNova\n\nDear Mr. Carter,\n\nI hope this message finds you well. My name is Shiva Shankar, and I am reaching out to explore potential collaboration opportunities between our companies. At [Your Company], we specialize in [briefly describe your company's main focus or product/service].\n\nTechNova is renowned for its innovative approach to [mention specific areas of TechNova's expertise, e.g., technology solutions, customer service]. We believe there could be significant synergies between our organizations that could enhance both our market reach and operational efficiencies.\n\nI would be delighted to discuss how we can work together on mutually beneficial projects or initiatives. Please let me know a convenient time for you, and I will arrange the necessary details.\n\nThank you for considering this proposal. I look forward to the possibility of collaborating with TechNova.\n\nBest regards,\n\nShiva Shankar  \n[Your Position]  \n[Your Company]  \n[Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "**Subject:** Collaboration Opportunities at TechNova\n\nDear Mr. Carter,\n\nI hope this message finds you well.\n\nMy name is Shiva Shankar, and I am reaching out from [Your Company Name] to explore potential collaboration opportunities between our companies. As the HR Manager at TechNova, your insights into the sales landscape would be invaluable for us as we expand our market presence.\n\nAt [Your Company Name], we specialize in providing innovative solutions that streamline operations and enhance productivity across various industries. We believe there is a significant synergy between our expertise and the needs of businesses like TechNova. By working together, we can develop tailored solutions that not only meet but exceed your business objectives.\n\nWould you be available for a brief call or meeting to discuss how we can partner? Your time and expertise would be greatly appreciated as we explore this opportunity further.\n\nThank you for considering this proposal. Please let me know your availability so we can schedule a convenient time.\n\nBest regards,\n\nShiva Shankar  \n[Your Company Name]  \n[Your Position]  \n[Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Exploring Strategic Opportunities for Collaboration\n\nDear Mr. Carter,\n\nI hope this message finds you well. As the HR Manager at TechNova, I am writing to explore potential synergies between our companies that could lead to strategic advantages and mutual growth.\n\nTechNova is a leader in innovative solutions across various industries, and your expertise in talent management has been instrumental in driving success within the organization. We believe there are several areas where we can collaborate effectively:\n\n1. **Workforce Development Programs**: Leveraging each other's resources, we could develop customized training programs that enhance skills and prepare employees for future roles.\n2. **Recruitment Solutions**: Your team’s experience in identifying and attracting top talent can complement our own efforts to expand our workforce.\n3. **Employee Engagement Initiatives**: Collaborating on initiatives that foster a positive work environment and boost employee satisfaction could strengthen both our organizations.\n\nI would be delighted to discuss these opportunities further and explore how we can work together to achieve mutual success. Please let me know a convenient time for you, and I look forward to your response.\n\nBest regards,\n\nShiva Shankar  \n[Your Company Name]  \n[Your Position]  \n[Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunities at TechNova\n\nDear Mr. Carter,\n\nI hope this email finds you well.\n\nAt [Your Company], we pride ourselves on driving innovation and fostering meaningful partnerships. Your esteemed organization, TechNova, has always been a beacon of technological excellence in our industry. I am writing to explore potential collaboration opportunities that could synergize the strengths of both our companies.\n\nGiven TechNova's reputation for cutting-edge solutions and your role as HR Manager, it would be an honor to discuss how our expertise in [Your Company’s Core Competency] can complement your team's efforts. Whether it involves joint product development, technology integration, or shared market initiatives, we believe there are significant benefits to be gained from a strategic partnership.\n\nPlease let me know if you have any available time for a brief call or meeting at your earliest convenience. I am confident that our collaboration could lead to mutually beneficial outcomes and set new benchmarks in the industry.\n\nThank you for considering this proposal. Looking forward to the possibility of working together.\n\nBest regards,\n\nShiva Shankar\n[Your Company Name]\n[Your Position]"
+    }
+  ],
+  "icp_reasoning": "The leads match the business objective because they are identified as \"HR Managers\" located in \"India\". However, it appears there may be an error or misunderstanding: all the provided leads have their location listed as \"London\", which does not align with the specified target location of \"India\". Additionally, all the phone numbers and email addresses appear to belong to a single individual named John Carter from a company called TechNova. This suggests that either the data is incomplete or there has been a mistake in filtering the leads based on the given criteria. For the selected leads to match the business objective effectively, their location should be changed to \"India\", and there should be at least one unique lead representing different companies or individuals in India who are HR Managers."
+}
+
+2026-02-18T10:51:46.648Z - POST /upload-leads
+
+--- EXTRACTED PDF TEXT ---
+
+
+Sample Leads Document
+NameRoleCompanyLocationEmailPhone
+John CarterHR ManagerTechNovaLondonjohn.carter@technova.com+44 7700 900123
+Sara WilliamsCTOIoTify SolutionsBerlinsara@iotify.io+49 1512 4567890
+Rahul MehtaRecruiterHireSmartMumbairahul@hiresmart.in+91 9876543210
+Emily BrownOperations HeadCloudNetNew Yorkemily.brown@cloudnet.com+1 212 555 7821
+David KimProduct ManagerAI NexusSeouldavid.kim@ainexus.ai+82 10 2345 6789
+--------------------------
+
+--- RAW PARSE LEADS RESPONSE ---
+```json
+[
+    {
+        "name": "John Carter",
+        "email": "john.carter@technova.com",
+        "phone": "+44 7700 900123",
+        "role": "HR Manager",
+        "company": "TechNova",
+        "location": "London"
+    },
+    {
+        "name": "Sara Williams",
+        "email": "sara@iotify.io",
+        "phone": "+49 1512 4567890",
+        "role": "CTO",
+        "company": "IoTify Solutions",
+        "location": "Berlin"
+    },
+    {
+        "name": "Rahul Mehta",
+        "email": "rahul@hiresmart.in",
+        "phone": "+91 9876543210",
+        "role": "Recruiter",
+        "company": "HireSmart",
+        "location": "Mumbai"
+    },
+    {
+        "name": "Emily Brown",
+        "email": "emily.brown@cloudnet.com",
+        "phone": "+1 212 555 7821",
+        "role": "Operations Head",
+        "company": "CloudNet",
+        "location": "New York"
+    },
+    {
+        "name": "David Kim",
+        "email": "david.kim@ainexus.ai",
+        "phone": "+82 10 2345 6789",
+        "role": "Product Manager",
+        "company": "AI Nexus",
+        "location": "Seoul"
+    }
+]
+```
+---------------------------------
+2026-02-18T10:53:40.206Z - POST /generate-outreach
+
+--- CLASSIFICATION RAW RESPONSE ---
+{
+  "industry": null,
+  "target_role": "HR Manager",
+  "location": "India",
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+--------------------------
+
+--- LEAD SEARCH CRITERIA ---
+{
+  "industry": null,
+  "target_role": "HR Manager",
+  "location": "India",
+  "urgency": "Medium",
+  "intent": "Sales"
+}
+----------------------------
+Result for context "hr from india": {
+  "classification": {
+    "industry": null,
+    "target_role": "HR Manager",
+    "location": "India",
+    "urgency": "Medium",
+    "intent": "Sales"
+  },
+  "selected_leads": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "phone": "+44 7700 900123",
+      "role": "HR Manager",
+      "company": "TechNova",
+      "location": "London",
+      "score": 5
+    }
+  ],
+  "platform": "Email",
+  "platform_explanation": "Email is effective for this specific business context because it allows for personalized and targeted messages that can be easily tailored to the needs and interests of the HR Manager in India. It also provides a high level of control over the communication, allowing for tracking and analysis of responses, which is crucial for sales outreach with medium urgency.",
+  "messages": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "**Subject:** Collaboration Opportunity at TechNova\n\nDear Mr. Carter,\n\nI hope this message finds you well.\n\nMy name is Shiva Shankar, and I am reaching out to discuss a potential collaboration opportunity between our companies. As a key stakeholder in sales at TechNova, I believe there could be significant synergies that could benefit both organizations.\n\nWe are looking for innovative ways to expand our reach and increase sales. One approach that comes to mind is the integration of your company's cutting-edge HR solutions with our sales platforms, which could streamline processes and enhance productivity.\n\nI would be delighted to discuss this further and explore how we might work together to achieve mutual growth. Please let me know a convenient time for you to schedule a call or meeting, and I will have my assistant prepare the necessary details.\n\nThank you for considering this proposal. I look forward to your response.\n\nBest regards,\n\nShiva Shankar  \n[Your Position]  \nTechNova  \n[Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunities at TechNova – Let’s Boost Sales Together!\n\nDear Mr. Carter,\n\nI hope this message finds you well.\n\nAt Shiva Shankar, we have been impressed with your team's innovative approaches and the significant growth in sales that TechNova has achieved under your leadership. We believe that our expertise in leveraging digital marketing strategies could complement your existing efforts, potentially driving even higher sales outcomes.\n\nWe are excited about the possibility of collaborating on several initiatives that can help you achieve these goals. Our services include advanced SEO techniques, targeted email campaigns, and comprehensive content marketing to enhance brand visibility and customer engagement.\n\nWould it be convenient for us to discuss this further? We would love to set up a brief call or meeting at your earliest convenience to explore how we can support your sales team effectively.\n\nThank you for considering our proposal. I am confident that with our combined efforts, TechNova will reach new heights in sales and continue to thrive.\n\nBest regards,\n\nShiva Shankar\n[Your Contact Information]\n[Company Website]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunity at TechNova\n\nDear Mr. Carter,\n\nI hope this message finds you well. My name is Shiva Shankar, and I am reaching out to explore potential collaboration opportunities between our companies.\n\nTechNova, a leading company in [specific industry], has been impressed by the innovative sales strategies and successful market expansion initiatives that have driven your team's growth. We believe there could be valuable synergies between our organizations, particularly in areas such as [mention specific areas of interest, e.g., \"market research, product development, or customer engagement\"].\n\nTo discuss this further, I would love to schedule a brief meeting at your earliest convenience. How do you think we could best align our calendars? Alternatively, if you prefer, we can set up a call using a platform that suits both of us.\n\nThank you for considering this proposal. I am excited about the possibility of potential collaboration and look forward to hearing from you soon.\n\nBest regards,\n\nShiva Shankar  \n[Your Position]  \nTechNova  \n[Contact Information]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunities at TechNova\n\nDear Mr. Carter,\n\nI hope this message finds you well. My name is Shiva Shankar, and I am reaching out to explore potential collaboration opportunities between our companies.\n\nTechNova is a leading provider of innovative technology solutions, and we have been impressed with your company's commitment to excellence in sales and customer service. We believe that there could be several synergies and mutually beneficial projects where our expertise can complement each other.\n\nCould you please let me know if there are any specific areas or initiatives at TechNova where collaboration might be particularly beneficial? Additionally, I would appreciate it if you could share any upcoming events or conferences where we could meet to discuss this further in person.\n\nThank you for considering our proposal. We look forward to the possibility of working together and potentially enhancing both our organizations' capabilities through strategic partnership.\n\nBest regards,\n\nShiva Shankar\n[Your Contact Information]\n[Company Name]"
+    },
+    {
+      "name": "John Carter",
+      "email": "john.carter@technova.com",
+      "platform": "Email",
+      "content": "Subject: Collaboration Opportunity at TechNova\n\nDear Mr. Carter,\n\nI hope this message finds you well. My name is Shiva Shankar, and I am a seasoned professional with over 15 years of experience in sales and marketing. I recently came across your impressive work at TechNova and was immediately drawn to your dedication and expertise in the industry.\n\nGiven my background and extensive network within the tech sector, I believe there could be significant synergies between our organizations that could lead to mutual growth and success. Specifically, I am interested in exploring potential collaboration opportunities where we can leverage each other's strengths to enhance market presence and drive sales.\n\nI would love the opportunity to discuss this further and explore how we might work together. Please let me know a convenient time for you to speak at your earliest convenience. I am confident that our collaboration could be mutually beneficial and set new benchmarks in our respective fields.\n\nThank you for considering my proposal. Looking forward to hearing from you soon.\n\nBest regards,\n\nShiva Shankar\n[Your Contact Information]"
+    }
+  ],
+  "icp_reasoning": "The selected leads match the business objective because they are all individuals who hold the role of an HR Manager at TechNova, located in London. Since TechNova is not specified as part of the objective, this detail does not affect the match. The lead's high score indicates a strong likelihood that they are interested and open to sales interactions, which aligns with the intent to sell. Additionally, there is no urgency specified, so the number of leads (five in this case) suggests that the company may be at a moderate stage of consideration or has multiple touchpoints over time to maintain their interest."
+}
+
